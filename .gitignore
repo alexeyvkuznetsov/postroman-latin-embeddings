@@ -1,0 +1,14 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+runs/*
+!runs/.gitkeep
+models/*
+!models/.gitkeep
+data/corpus_plain.txt
+data/corpus_pos.txt
+data/vocab_pos.csv
+results/tested.txt
+*.zip
+*.part
+*.tmp

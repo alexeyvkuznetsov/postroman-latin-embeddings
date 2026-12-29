@@ -1,0 +1,23 @@
+{
+  "period": "450–750",
+  "records": 1826,
+  "tokens": 4468666,
+  "sequences": 201169,
+  "changed_positions": 882,
+  "vocabulary": {
+    "plain": 29529,
+    "pos": 32827
+  },
+  "sha256": {
+    "corpus_plain.txt": "b72162976e9ef93d506da3fca10053bdd868f14d0a0feea298f601294d755911",
+    "vocab_pos.csv": "79ab94ffe6737266b26a71157893049ff9ece886bf83bf3768f726fcb73412e7",
+    "metadata.csv": "f7f7c2b5a45bd450424482c11b0c224fbf7c074152db8f935669c9670f9a5d22",
+    "applied.csv": "48a03c8008cbf432b21d03852c72df382d1e48e0e6dc68fbdccb446205c6e080",
+    "corpus_pos.txt": "be83c89e286fe5bc25103c101aed74fcc80977d2fba7840d8ed5a869eb98c010"
+  },
+  "without_beda": {
+    "records": 1796,
+    "tokens": 3558202,
+    "sequences": 165478
+  }
+}
