@@ -1,0 +1,10 @@
+﻿lemma,model,seed,k,selected,mean,min,max,matches,neighbors
+ciuitas,CBOW · 50,8,10,6,6.0,5,7,urbs insula uilla oppidum regio castellum,urbs regio hierosolyma prouincia uilla insula castellum oppidum basilica ecclesia
+ciuitas,CBOW · 5,2,10,5,5.8,5,7,urbs insula uilla oppidum regio,urbs prouincia regio oppidum territorium insula hierosolyma dioecesis uilla sicilia
+ciuitas,Skip-gram · 5,5,10,1,1.8,1,3,urbs,urbs prouincia metropolis hierosolyma ciuitatula neapolis ciuis beneuentanus pentapolis ecclesia
+pontifex,CBOW · 50,8,9,1,1.0,1,1,sacerdos,sacerdos antistes praesul episcopus seuerinus archiepiscopus stephanus ueneratio patronus
+pontifex,CBOW · 5,2,9,1,1.0,1,1,sacerdos,antistes praesul sacerdos archiepiscopus seuerinus stephanus episcopus agathon papa
+pontifex,Skip-gram · 5,5,9,1,1.0,1,1,sacerdos,sacerdos antistes treuerensis arnulfus praesul turoni eboracus treuirensis uedastus
+potestas,CBOW · 50,8,10,0,0.0,0,0,,principatus dominatio potentia creatura dignitas arbitrium licentia libertas dominor potens
+potestas,CBOW · 5,2,10,0,0.0,0,0,,dominatio principatus potentia libertas dignitas dominor arbitrium licentia dominatus maiestas
+potestas,Skip-gram · 5,5,10,0,0.0,0,0,,dominatio pontificium actu potentia principor dignitas dominatus coaeternitas iudiciarius principatus
