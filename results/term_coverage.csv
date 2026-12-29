@@ -1,0 +1,73 @@
+﻿lemma,group,core,pos,full,noBeda,Beda,Beda_share,token_pos,count_pos,in_ft_cbow,in_ft_sg,in_w2v_cbow,in_w2v_sg,in_ft_cbow_mc50,in_ft_cbow_pos,in_ft_cbow_pos_mc50,in_ft_cbow_nobeda
+populus,Общности и происхождение,1,NN,5142,3771,1371,0.26662777129521587,populus@NN,5142,True,True,True,True,True,True,True,True
+gens,Общности и происхождение,1,NN,3374,2087,1287,0.3814463544754001,gens@NN,3374,True,True,True,True,True,True,True,True
+natio,Общности и происхождение,1,NN,376,214,162,0.4308510638297872,natio@NN,376,True,True,True,True,True,True,True,True
+plebs,Общности и происхождение,1,NN,755,571,184,0.24370860927152319,plebs@NN,755,True,True,True,True,True,True,True,True
+uulgus,Общности и происхождение,0,NN,170,111,59,0.34705882352941175,uulgus@NN,170,True,True,True,True,True,True,True,True
+multitudo,Общности и происхождение,0,NN,1009,819,190,0.18830525272547077,multitudo@NN,1009,True,True,True,True,True,True,True,True
+tribus,Общности и происхождение,0,NN,255,151,104,0.40784313725490196,tribus@NN,255,True,True,True,True,True,True,True,True
+stirps,Общности и происхождение,0,NN,194,118,76,0.3917525773195876,stirps@NN,194,True,True,True,True,True,True,True,True
+genus,Общности и происхождение,0,NN,5569,5064,505,0.09068055306159095,genus@NN,5569,True,True,True,True,True,True,True,True
+familia,Общности и происхождение,0,NN,345,261,84,0.24347826086956523,familia@NN,345,True,True,True,True,True,True,True,True
+communitas,Общности и происхождение,0,NN,44,44,0,0.0,communitas@NN,44,True,True,True,True,False,True,False,True
+societas,Общности и происхождение,0,NN,328,188,140,0.4268292682926829,societas@NN,328,True,True,True,True,True,True,True,True
+ciuitas,Город и территория,1,NN,3734,2775,959,0.25682913765399035,ciuitas@NN,3734,True,True,True,True,True,True,True,True
+urbs,Город и территория,1,NN,2358,2100,258,0.10941475826972011,urbs@NN,2358,True,True,True,True,True,True,True,True
+ciuis,Город и территория,0,NN,665,500,165,0.24812030075187969,ciuis@NN,665,True,True,True,True,True,True,True,True
+oppidum,Город и территория,0,NN,198,170,28,0.1414141414141414,oppidum@NN,198,True,True,True,True,True,True,True,True
+castrum,Город и территория,0,NN,449,343,106,0.23608017817371937,castrum@NN,449,True,True,True,True,True,True,True,True
+patria,Город и территория,0,NN,992,639,353,0.3558467741935484,patria@NN,992,True,True,True,True,True,True,True,True
+prouincia,Город и территория,0,NN,1191,899,292,0.24517212426532325,prouincia@NN,1191,True,True,True,True,True,True,True,True
+regio,Город и территория,0,NN,882,647,235,0.26643990929705214,regio@NN,882,True,True,True,True,True,True,True,True
+territorium,Город и территория,0,NN,163,156,7,0.04294478527607362,territorium@NN,163,True,True,True,True,True,True,True,True
+municipium,Город и территория,0,NN,27,24,3,0.1111111111111111,municipium@NN,27,True,True,True,True,False,True,False,True
+pagus,Город и территория,0,NN,138,134,4,0.028985507246376812,pagus@NN,138,True,True,True,True,True,True,True,True
+respublica,Город и территория,0,NN,0,0,0,,respublica@NN,0,False,False,False,False,False,False,False,False
+rex,Власть и должности,1,NN,5533,4027,1506,0.27218507138984277,rex@NN,5533,True,True,True,True,True,True,True,True
+princeps,Власть и должности,0,NN,2335,1924,411,0.176017130620985,princeps@NN,2172,True,True,True,True,True,True,True,True
+dux,Власть и должности,1,NN,937,773,164,0.17502668089647813,dux@NN,937,True,True,True,True,True,True,True,True
+imperator,Власть и должности,0,NN,1575,1534,41,0.02603174603174603,imperator@NN,1575,True,True,True,True,True,True,True,True
+comes,Власть и должности,0,NN,439,364,75,0.17084282460136674,comes@NN,439,True,True,True,True,True,True,True,True
+magistratus,Власть и должности,0,NN,39,26,13,0.3333333333333333,magistratus@NN,37,True,True,True,True,False,True,False,True
+regnum,Власть и должности,1,NN,3783,2433,1350,0.3568596352101507,regnum@NN,3783,True,True,True,True,True,True,True,True
+imperium,Власть и должности,1,NN,1192,963,229,0.19211409395973153,imperium@NN,1192,True,True,True,True,True,True,True,True
+principatus,Власть и должности,1,NN,144,121,23,0.1597222222222222,principatus@NN,144,True,True,True,True,True,True,True,True
+potestas,Власть и должности,1,NN,2329,1949,380,0.16316015457277802,potestas@NN,2329,True,True,True,True,True,True,True,True
+auctoritas,Власть и должности,1,NN,1369,1209,160,0.1168736303871439,auctoritas@NN,1369,True,True,True,True,True,True,True,True
+dominium,Власть и должности,0,NN,136,123,13,0.09558823529411764,dominium@NN,136,True,True,True,True,True,True,True,True
+lex,Право и суд,1,NN,3729,2522,1207,0.32367927058192547,lex@NN,3729,True,True,True,True,True,True,True,True
+ius,Право и суд,0,NN,1191,1081,110,0.09235936188077246,ius@NN,1191,True,True,True,True,True,True,True,True
+iustitia,Право и суд,0,NN,2476,1939,537,0.21688206785137318,iustitia@NN,2476,True,True,True,True,True,True,True,True
+iudex,Право и суд,0,NN,1849,1619,230,0.12439156300703083,iudex@NN,1849,True,True,True,True,True,True,True,True
+iudicium,Право и суд,0,NN,3766,3215,551,0.14630908125331918,iudicium@NN,3766,True,True,True,True,True,True,True,True
+iudico,Право и суд,0,V,2016,1764,252,0.125,iudico@V,2016,True,True,True,True,True,True,True,True
+causa,Право и суд,0,NN,4136,3799,337,0.08147969052224371,causa@NN,4101,True,True,True,True,True,True,True,True
+sententia,Право и суд,0,NN,2302,1952,350,0.1520417028670721,sententia@NN,2302,True,True,True,True,True,True,True,True
+decretum,Право и суд,0,NN,298,251,47,0.15771812080536912,decretum@NN,298,True,True,True,True,True,True,True,True
+constitutio,Право и суд,0,NN,289,275,14,0.04844290657439446,constitutio@NN,289,True,True,True,True,True,True,True,True
+iussio,Право и суд,0,NN,452,434,18,0.03982300884955752,iussio@NN,452,True,True,True,True,True,True,True,True
+consuetudo,Право и суд,0,NN,787,643,144,0.18297331639135958,consuetudo@NN,787,True,True,True,True,True,True,True,True
+ecclesia,Церковь и служение,1,NN,10966,8008,2958,0.2697428415101222,ecclesia@NN,10966,True,True,True,True,True,True,True,True
+pontifex,Церковь и служение,1,NN,1124,901,223,0.19839857651245552,pontifex@NN,1124,True,True,True,True,True,True,True,True
+episcopus,Церковь и служение,0,NN,6408,5864,544,0.08489388264669163,episcopus@NN,6408,True,True,True,True,True,True,True,True
+sacerdos,Церковь и служение,0,NN,2584,1883,701,0.27128482972136225,sacerdos@NN,2584,True,True,True,True,True,True,True,True
+clerus,Церковь и служение,0,NN,309,285,24,0.07766990291262135,clerus@NN,309,True,True,True,True,True,True,True,True
+presbyter,Церковь и служение,0,NN,1441,1273,168,0.11658570437196392,presbyter@NN,1441,True,True,True,True,True,True,True,True
+diaconus,Церковь и служение,0,NN,553,528,25,0.045207956600361664,diaconus@NN,553,True,True,True,True,True,True,True,True
+antistes,Церковь и служение,0,NN,608,442,166,0.2730263157894737,antistes@NN,608,True,True,True,True,True,True,True,True
+concilium,Церковь и служение,0,NN,819,780,39,0.047619047619047616,concilium@NN,819,True,True,True,True,True,True,True,True
+synodus,Церковь и служение,0,NN,1440,1380,60,0.041666666666666664,synodus@NN,1440,True,True,True,True,True,True,True,True
+ministerium,Церковь и служение,0,NN,714,500,214,0.29971988795518206,ministerium@NN,714,True,True,True,True,True,True,True,True
+officium,Церковь и служение,0,NN,1417,1181,236,0.16654904728299225,officium@NN,1417,True,True,True,True,True,True,True,True
+pax,Статус и отношения власти,1,NN,1981,1480,501,0.25290257445734476,pax@NN,1981,True,True,True,True,True,True,True,True
+bellum,Статус и отношения власти,0,NN,789,664,125,0.15842839036755388,bellum@NN,789,True,True,True,True,True,True,True,True
+fides,Статус и отношения власти,0,NN,5987,3872,2115,0.3532654083848338,fides@NN,5987,True,True,True,True,True,True,True,True
+libertas,Статус и отношения власти,0,NN,540,443,97,0.17962962962962964,libertas@NN,536,True,True,True,True,True,True,True,True
+seruitus,Статус и отношения власти,0,NN,376,265,111,0.29521276595744683,seruitus@NN,369,True,True,True,True,True,True,True,True
+seruus,Статус и отношения власти,0,NN,1903,1569,334,0.17551234892275355,seruus@NN,1818,True,True,True,True,True,True,True,True
+liber,Статус и отношения власти,0,ADJ,3340,2628,712,0.21317365269461078,liber@ADJ,897,True,True,True,True,True,True,True,True
+dominus,Статус и отношения власти,0,NN,22294,15833,6461,0.2898089171974522,dominus@NN,22294,True,True,True,True,True,True,True,True
+dominatio,Статус и отношения власти,0,NN,176,163,13,0.07386363636363637,dominatio@NN,176,True,True,True,True,True,True,True,True
+rego,Статус и отношения власти,0,V,1671,1460,211,0.12627169359664872,rego@V,1671,True,True,True,True,True,True,True,True
+impero,Статус и отношения власти,0,V,521,431,90,0.1727447216890595,impero@V,521,True,True,True,True,True,True,True,True
+oboedio,Статус и отношения власти,0,V,441,359,82,0.18594104308390022,oboedio@V,441,True,True,True,True,True,True,True,True
