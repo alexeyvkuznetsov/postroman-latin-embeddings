@@ -9,6 +9,6 @@ runs/*
 #data/corpus_pos.txt
 #data/vocab_pos.csv
 #results/tested.txt
-*.zip
+#*.zip
 *.part
 *.tmp
