@@ -9,3 +9,6 @@
 *.txt -text
 *.model -text
 *.vec -text
+*.html text eol=lf
+*.pdf -text
+*.png -text

@@ -1,73 +1,73 @@
-﻿lemma,group,core,pos
-populus,Общности и происхождение,1,NN
-gens,Общности и происхождение,1,NN
-natio,Общности и происхождение,1,NN
-plebs,Общности и происхождение,1,NN
-uulgus,Общности и происхождение,0,NN
-multitudo,Общности и происхождение,0,NN
-tribus,Общности и происхождение,0,NN
-stirps,Общности и происхождение,0,NN
-genus,Общности и происхождение,0,NN
-familia,Общности и происхождение,0,NN
-communitas,Общности и происхождение,0,NN
-societas,Общности и происхождение,0,NN
-ciuitas,Город и территория,1,NN
-urbs,Город и территория,1,NN
-ciuis,Город и территория,0,NN
-oppidum,Город и территория,0,NN
-castrum,Город и территория,0,NN
-patria,Город и территория,0,NN
-prouincia,Город и территория,0,NN
-regio,Город и территория,0,NN
-territorium,Город и территория,0,NN
-municipium,Город и территория,0,NN
-pagus,Город и территория,0,NN
-respublica,Город и территория,0,NN
-rex,Власть и должности,1,NN
-princeps,Власть и должности,0,NN
-dux,Власть и должности,1,NN
-imperator,Власть и должности,0,NN
-comes,Власть и должности,0,NN
-magistratus,Власть и должности,0,NN
-regnum,Власть и должности,1,NN
-imperium,Власть и должности,1,NN
-principatus,Власть и должности,1,NN
-potestas,Власть и должности,1,NN
-auctoritas,Власть и должности,1,NN
-dominium,Власть и должности,0,NN
-lex,Право и суд,1,NN
-ius,Право и суд,0,NN
-iustitia,Право и суд,0,NN
-iudex,Право и суд,0,NN
-iudicium,Право и суд,0,NN
-iudico,Право и суд,0,V
-causa,Право и суд,0,NN
-sententia,Право и суд,0,NN
-decretum,Право и суд,0,NN
-constitutio,Право и суд,0,NN
-iussio,Право и суд,0,NN
-consuetudo,Право и суд,0,NN
-ecclesia,Церковь и служение,1,NN
-pontifex,Церковь и служение,1,NN
-episcopus,Церковь и служение,0,NN
-sacerdos,Церковь и служение,0,NN
-clerus,Церковь и служение,0,NN
-presbyter,Церковь и служение,0,NN
-diaconus,Церковь и служение,0,NN
-antistes,Церковь и служение,0,NN
-concilium,Церковь и служение,0,NN
-synodus,Церковь и служение,0,NN
-ministerium,Церковь и служение,0,NN
-officium,Церковь и служение,0,NN
-pax,Статус и отношения власти,1,NN
-bellum,Статус и отношения власти,0,NN
-fides,Статус и отношения власти,0,NN
-libertas,Статус и отношения власти,0,NN
-seruitus,Статус и отношения власти,0,NN
-seruus,Статус и отношения власти,0,NN
-liber,Статус и отношения власти,0,ADJ
-dominus,Статус и отношения власти,0,NN
-dominatio,Статус и отношения власти,0,NN
-rego,Статус и отношения власти,0,V
-impero,Статус и отношения власти,0,V
-oboedio,Статус и отношения власти,0,V
+﻿lemma,group,pos
+populus,Общности и происхождение,NN
+gens,Общности и происхождение,NN
+natio,Общности и происхождение,NN
+plebs,Общности и происхождение,NN
+uulgus,Общности и происхождение,NN
+multitudo,Общности и происхождение,NN
+tribus,Общности и происхождение,NN
+stirps,Общности и происхождение,NN
+genus,Общности и происхождение,NN
+familia,Общности и происхождение,NN
+communitas,Общности и происхождение,NN
+societas,Общности и происхождение,NN
+ciuitas,Город и территория,NN
+urbs,Город и территория,NN
+ciuis,Город и территория,NN
+oppidum,Город и территория,NN
+castrum,Город и территория,NN
+patria,Город и территория,NN
+prouincia,Город и территория,NN
+regio,Город и территория,NN
+territorium,Город и территория,NN
+municipium,Город и территория,NN
+pagus,Город и территория,NN
+respublica,Город и территория,NN
+rex,Власть и должности,NN
+princeps,Власть и должности,NN
+dux,Власть и должности,NN
+imperator,Власть и должности,NN
+comes,Власть и должности,NN
+magistratus,Власть и должности,NN
+regnum,Власть и должности,NN
+imperium,Власть и должности,NN
+principatus,Власть и должности,NN
+potestas,Власть и должности,NN
+auctoritas,Власть и должности,NN
+dominium,Власть и должности,NN
+lex,Право и суд,NN
+ius,Право и суд,NN
+iustitia,Право и суд,NN
+iudex,Право и суд,NN
+iudicium,Право и суд,NN
+iudico,Право и суд,V
+causa,Право и суд,NN
+sententia,Право и суд,NN
+decretum,Право и суд,NN
+constitutio,Право и суд,NN
+iussio,Право и суд,NN
+consuetudo,Право и суд,NN
+ecclesia,Церковь и служение,NN
+pontifex,Церковь и служение,NN
+episcopus,Церковь и служение,NN
+sacerdos,Церковь и служение,NN
+clerus,Церковь и служение,NN
+presbyter,Церковь и служение,NN
+diaconus,Церковь и служение,NN
+antistes,Церковь и служение,NN
+concilium,Церковь и служение,NN
+synodus,Церковь и служение,NN
+ministerium,Церковь и служение,NN
+officium,Церковь и служение,NN
+pax,Статус и отношения власти,NN
+bellum,Статус и отношения власти,NN
+fides,Статус и отношения власти,NN
+libertas,Статус и отношения власти,NN
+seruitus,Статус и отношения власти,NN
+seruus,Статус и отношения власти,NN
+liber,Статус и отношения власти,ADJ
+dominus,Статус и отношения власти,NN
+dominatio,Статус и отношения власти,NN
+rego,Статус и отношения власти,V
+impero,Статус и отношения власти,V
+oboedio,Статус и отношения власти,V

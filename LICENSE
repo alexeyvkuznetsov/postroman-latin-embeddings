@@ -2,7 +2,7 @@ MIT License
 
 Scope: original software code in this repository only. This licence does not
 cover the corpus, source texts, annotations, trained models, the third-party
-LiLa benchmark or other third-party content. See docs/DATA_LICENSE.md.
+LiLa benchmark or other third-party content. See DATA_LICENSE.md.
 
 Copyright (c) 2026 Alexey Kuznetsov
 
