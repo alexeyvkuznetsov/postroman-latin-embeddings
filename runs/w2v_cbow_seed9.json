@@ -1,0 +1,41 @@
+{
+  "series": "w2v_cbow",
+  "seed": 9,
+  "file": "w2v_cbow_seed9.model",
+  "model": "Word2Vec",
+  "corpus": "full",
+  "parameters": {
+    "vector_size": 100,
+    "window": 5,
+    "epochs": 10,
+    "negative": 5,
+    "sample": 0.001,
+    "workers": 1,
+    "shrink_windows": true,
+    "hs": 0,
+    "cbow_mean": 1,
+    "alpha": 0.025,
+    "min_alpha": 0.0001,
+    "sorted_vocab": 1,
+    "ns_exponent": 0.75,
+    "sg": 0,
+    "min_count": 5,
+    "seed": 9
+  },
+  "hashfxn": "zlib.crc32",
+  "source_sha256": "b72162976e9ef93d506da3fca10053bdd868f14d0a0feea298f601294d755911",
+  "metadata_sha256": "f7f7c2b5a45bd450424482c11b0c224fbf7c074152db8f935669c9670f9a5d22",
+  "sha256": "be043c12c32b00a81b3f8a3e114b955723dbcff0e533044d60532a61070e5a43",
+  "vocabulary": 16590,
+  "environment": {
+    "python": "3.12.10",
+    "system": "Windows-2022Server-10.0.20348-SP0",
+    "gensim": "4.4.0",
+    "numpy": "2.6.0",
+    "scipy": "1.18.1",
+    "pandas": "3.1.2",
+    "pythonhashseed": "unset"
+  },
+  "seconds": 93.46,
+  "effective_tokens": 36158855
+}
