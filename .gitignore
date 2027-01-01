@@ -1,10 +1,18 @@
-.ipynb_checkpoints/
-__pycache__/
 .venv/
-runs/backup/
-experiment/
-models/*.vec
-figures/*.pdf
-figures/*.svg
-*.part
+.cache/
+__pycache__/
+.ipynb_checkpoints/
+.partial-*/
 *.tmp
+*.part
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+# Локальные веса. Решение о распространении принимается отдельно.
+/models/**/*.model
+/models/**/*.kv
+/models/**/*.npy
+/results/query_*
+/figures/query_*
+/postroman-results-*.zip

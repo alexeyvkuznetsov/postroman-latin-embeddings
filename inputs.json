@@ -1,0 +1,14 @@
+{
+  "data/applied.csv": "48a03c8008cbf432b21d03852c72df382d1e48e0e6dc68fbdccb446205c6e080",
+  "data/corpus_plain.txt": "b72162976e9ef93d506da3fca10053bdd868f14d0a0feea298f601294d755911",
+  "data/corpus_pos.txt": "be83c89e286fe5bc25103c101aed74fcc80977d2fba7840d8ed5a869eb98c010",
+  "data/manifest.json": "3c3734cd68195f0642f100ad3cfdb7485f479a6f653c3ec8592ab97f1010202c",
+  "data/metadata.csv": "f7f7c2b5a45bd450424482c11b0c224fbf7c074152db8f935669c9670f9a5d22",
+  "data/vocab_plain.csv": "b87f6d642773c1b0e04dde57da6445483ef3491ef0e4255971132711356692f0",
+  "data/vocab_pos.csv": "79ab94ffe6737266b26a71157893049ff9ece886bf83bf3768f726fcb73412e7",
+  "evaluation/latinise_neighbors.csv": "c9cc77b370b0d13668cbb41c43ccb35371b021bb0a56bff7ac8e2ddd968414f0",
+  "evaluation/latinise_sources.csv": "79055eff68a9f72529a7fb4e993ab29dcd78becbc0d0530f2cb43484ad672208",
+  "evaluation/pos_mapping.csv": "9febb77f2f0c8138470f3950f3a93b4d2c01246e62994fbd8a844ec488c99456",
+  "evaluation/syn-selection-benchmark-Latin.tsv": "2b7f9efbe9d69586d2f88d10adb8286599d8101f07389350dd57f2ef6367b19d",
+  "evaluation/terms.csv": "f330d3ba9afce8217f530a6d11fb60174bfb269abda39f9257503a752d928269"
+}

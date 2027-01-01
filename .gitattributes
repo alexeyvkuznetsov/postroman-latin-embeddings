@@ -1,14 +1,10 @@
-* text=auto
-*.py text eol=lf
+* text=auto eol=lf
+/data/** -text
+/evaluation/** -text
+/results/** -text
+*.model binary
+*.kv binary
+*.png binary
+*.zip binary
 *.ipynb text eol=lf
-*.md text eol=lf
-*.json text eol=lf
-*.cff text eol=lf
-*.csv -text
-*.tsv -text
-*.txt -text
-*.model -text
-*.vec -text
-*.html text eol=lf
-*.pdf -text
-*.png -text
+*.svg text eol=lf

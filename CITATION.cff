@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "При использовании ресурса укажите название проекта, автора и идентификатор использованной публикации. Источники данных перечислены в DATA_LICENSE.md."
+title: "Postroman Latin Embeddings. Латинские тексты 450–750 гг."
+type: software
+authors:
+  - family-names: "Kuznetsov"
+    given-names: "Alexey"
+repository-code: "https://github.com/alexeyvkuznetsov/postroman-latin-embeddings"
+keywords:
+  - Latin
+  - historical semantics
+  - Word2Vec
+  - computational history
