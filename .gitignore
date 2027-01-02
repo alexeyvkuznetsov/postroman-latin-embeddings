@@ -1,3 +1,4 @@
+# Окружение Python, временные файлы и рабочие результаты
 .venv/
 .cache/
 __pycache__/
@@ -6,13 +7,19 @@ __pycache__/
 *.tmp
 *.part
 *.log
+*.pyc
 .DS_Store
 Thumbs.db
 desktop.ini
-# Локальные веса. Решение о распространении принимается отдельно.
-/models/**/*.model
-/models/**/*.kv
-/models/**/*.npy
-/results/query_*
-/figures/query_*
-/postroman-results-*.zip
+/local/
+# Веса, массивы и архивы хранятся отдельно от Git
+*.model
+*.kv
+*.npy
+*.npz
+*.zip
+*.bundle
+/models/*
+!/models/README.md
+!/models/catalog.csv
+!/models/sources.csv

@@ -1,0 +1,25 @@
+﻿series,method,lemma,length,unique,shared,matches,neighbors
+cbow_plain,B,ciuitas,10,10,7,urbs insula uilla oppidum castrum regio castellum,urbs regio prouincia hierosolyma insula oppidum dioecesis uilla castrum castellum
+cbow_plain,V,ciuitas,10,10,7,urbs insula uilla oppidum castrum regio castellum,urbs regio prouincia hierosolyma insula oppidum uilla dioecesis castellum castrum
+cbow_plain,B,pontifex,9,9,1,sacerdos,antistes praesul sacerdos archiepiscopus episcopus stephanus seuerinus papa archediaconus
+cbow_plain,V,pontifex,9,9,1,sacerdos,antistes praesul sacerdos archiepiscopus episcopus stephanus seuerinus papa dionysius
+cbow_plain,B,potestas,10,10,0,,potentia dominatio dignitas principatus licentia dominor libertas arbitrium dominatus creatura
+cbow_plain,V,potestas,10,10,0,,potentia dominatio dignitas principatus libertas dominatus dominor arbitrium licentia creatura
+cbow_pos,B,ciuitas,10,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN prouincia@NN regio@NN insula@NN hierosolyma@NE oppidum@NN castrum@NN castellum@NN uilla@NN dioecesis@NN
+cbow_pos,V,ciuitas,10,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN prouincia@NN insula@NN regio@NN hierosolyma@NE oppidum@NN castellum@NN castrum@NN uilla@NN dioecesis@NN
+cbow_pos,B,pontifex,9,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN archiepiscopus@NN episcopus@NN papa@NN stephanus@NP seuerinus@NP agathon@NP
+cbow_pos,V,pontifex,9,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN archiepiscopus@NN papa@NN episcopus@NN stephanus@NP seuerinus@NP dionysius@NP
+cbow_pos,B,potestas,10,10,0,,potentia@NN dominatio@NN dignitas@NN principatus@NN licentia@NN libertas@NN arbitrium@NN dominor@V dominatus@NN creatura@NN
+cbow_pos,V,potestas,10,10,0,,potentia@NN dominatio@NN dignitas@NN principatus@NN libertas@NN dominatus@NN dominor@V arbitrium@NN licentia@NN creatura@NN
+sg_plain,B,ciuitas,10,10,3,urbs oppidum regio,urbs prouincia metropolis hierosolyma dioecesis pentapolis regio carnotina sebastia oppidum
+sg_plain,V,ciuitas,10,10,2,urbs regio,urbs prouincia metropolis hierosolyma dioecesis regio pentapolis carnotina sebastia palaestina
+sg_plain,B,pontifex,9,9,1,sacerdos,sacerdos antistes praesul episcopus treuerensis presbyter uedastus treuirensis turoni
+sg_plain,V,pontifex,9,9,1,sacerdos,sacerdos antistes praesul presbyter uedastus episcopus treuerensis turoni treuirensis
+sg_plain,B,potestas,10,10,0,,dominatio pontificium potentia principor dignitas principatus dominatus iudiciarius terrigenus actu
+sg_plain,V,potestas,10,10,0,,dominatio potentia pontificium principor principatus dominatus dignitas iudiciarius terrigenus actu
+sg_pos,B,ciuitas,10,10,2,urbs regio,urbs@NN prouincia@NN metropolis@NN hierosolyma@NE cyrene@NP regio@NN pentapolis@NE sebastia@NP dioecesis@NN palaestina@NE
+sg_pos,V,ciuitas,10,10,2,urbs regio,urbs@NN prouincia@NN metropolis@NN hierosolyma@NE cyrene@NP pentapolis@NE sebastia@NP regio@NN palaestina@NE ecclesia@NN
+sg_pos,B,pontifex,9,9,1,sacerdos,sacerdos@NN antistes@NN praesul@NN uedastus@NP episcopus@NN presbyter@NN eboracus@ADJ ursinus@NP arnulfus@NP
+sg_pos,V,pontifex,9,9,1,sacerdos,sacerdos@NN praesul@NN antistes@NN uedastus@NP presbyter@NN eboracus@ADJ episcopus@NN ursinus@NP arnulfus@NP
+sg_pos,B,potestas,10,10,0,,dominatio@NN potentia@NN pontificium@NN dignitas@NN principor@V dominatus@NN principatus@NN iudiciarius@ADJ coaeternitas@NN actu@ADV
+sg_pos,V,potestas,10,10,0,,dominatio@NN potentia@NN pontificium@NN principor@V dignitas@NN dominatus@NN principatus@NN iudiciarius@ADJ iurisdictio@NN terrigenus@ADJ

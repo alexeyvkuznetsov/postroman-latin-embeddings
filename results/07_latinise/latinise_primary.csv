@@ -1,0 +1,4 @@
+﻿lemma,length,shared,matches,neighbors
+ciuitas,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN prouincia@NN insula@NN regio@NN hierosolyma@NE oppidum@NN castellum@NN castrum@NN uilla@NN dioecesis@NN
+pontifex,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN archiepiscopus@NN papa@NN episcopus@NN stephanus@NP seuerinus@NP dionysius@NP
+potestas,10,0,,potentia@NN dominatio@NN dignitas@NN principatus@NN libertas@NN dominatus@NN dominor@V arbitrium@NN licentia@NN creatura@NN

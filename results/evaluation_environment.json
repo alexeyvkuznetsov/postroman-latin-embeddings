@@ -1,9 +1,0 @@
-{
-  "python": "3.12.10",
-  "gensim": "4.4.0",
-  "numpy": "2.6.0",
-  "scipy": "1.18.1",
-  "pandas": "3.1.2",
-  "system": "Windows-2022Server-10.0.20348-SP0",
-  "pythonhashseed": "unset"
-}

@@ -1,0 +1,9 @@
+﻿series,method,ciuitas,pontifex,potestas
+cbow_plain,B,7,1,0
+cbow_plain,V,7,1,0
+cbow_pos,B,7,1,0
+cbow_pos,V,7,1,0
+sg_plain,B,3,1,0
+sg_plain,V,2,1,0
+sg_pos,B,2,1,0
+sg_pos,V,2,1,0
