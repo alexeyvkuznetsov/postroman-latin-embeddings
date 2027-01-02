@@ -1,0 +1,12 @@
+{
+  "primary": "cbow_pos",
+  "method": "mean_cosine",
+  "dimensions": 2500,
+  "vocabulary": 18288,
+  "files": {
+    "models/averaged/w2v_cbow_pos_mean25.kv": "6e82a11e9346500373738ce3c017b78f03e38d1470d551deea207d9a83d82769",
+    "models/averaged/w2v_cbow_pos_mean25.model": "41ab3db8b94e0b28de08d05d3b37b9c6f199b26c3a17b50b633d2fc3e9968bb8"
+  },
+  "validation": "8730c3a99f673b31849d347d690972333b6c2bc527a3cb95e59265b630618af9",
+  "neighbors": "317a73df4afc1a66589cab597a01957e648f542a6ae1da5489c9d2dc7e0de846"
+}
