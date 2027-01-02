@@ -1,0 +1,601 @@
+﻿series,threshold,lemma,seed,length,shared,matches,neighbors
+cbow_plain,5,ciuitas,1,10,6,urbs insula uilla oppidum regio castellum,urbs hierosolyma regio prouincia oppidum insula territorium castellum uilla dioecesis
+cbow_plain,5,ciuitas,2,10,5,urbs insula uilla oppidum regio,urbs prouincia regio oppidum territorium insula hierosolyma uilla dioecesis sicilia
+cbow_plain,5,ciuitas,3,10,5,urbs insula uilla oppidum regio,urbs insula prouincia regio hierosolyma oppidum dioecesis sicilia territorium uilla
+cbow_plain,5,ciuitas,4,10,7,urbs insula uilla oppidum castrum regio castellum,urbs hierosolyma prouincia regio insula castellum uilla oppidum dioecesis castrum
+cbow_plain,5,ciuitas,5,10,6,urbs insula uilla oppidum castrum regio,urbs regio prouincia hierosolyma uilla castrum dioecesis oppidum insula territorium
+cbow_plain,5,ciuitas,6,10,6,urbs insula uilla oppidum regio castellum,urbs prouincia hierosolyma insula regio uilla oppidum castellum dioecesis parochia
+cbow_plain,5,ciuitas,7,10,6,urbs insula uilla oppidum castrum regio,urbs prouincia regio oppidum hierosolyma insula castrum dioecesis uilla territorium
+cbow_plain,5,ciuitas,8,10,5,urbs insula oppidum castrum regio,urbs regio prouincia castrum hierosolyma oppidum insula parochia dioecesis basilica
+cbow_plain,5,ciuitas,9,10,6,urbs insula uilla oppidum castrum regio,urbs prouincia regio insula oppidum uilla hierosolyma dioecesis castrum territorium
+cbow_plain,5,ciuitas,10,10,5,urbs insula oppidum regio castellum,urbs regio prouincia oppidum hierosolyma domus castellum dioecesis insula parochia
+cbow_plain,5,ciuitas,11,10,5,urbs insula oppidum regio castellum,urbs hierosolyma prouincia regio insula oppidum castellum sicilia dioecesis domus
+cbow_plain,5,ciuitas,12,10,7,urbs insula uilla oppidum castrum regio castellum,urbs hierosolyma prouincia regio insula dioecesis uilla castrum castellum oppidum
+cbow_plain,5,ciuitas,13,10,5,urbs insula oppidum regio castellum,urbs prouincia regio insula hierosolyma dioecesis oppidum castellum territorium parochia
+cbow_plain,5,ciuitas,14,10,6,urbs insula uilla oppidum castrum regio,urbs prouincia regio hierosolyma oppidum castrum insula dioecesis uilla parochia
+cbow_plain,5,ciuitas,15,10,6,urbs insula uilla oppidum regio castellum,urbs prouincia hierosolyma regio insula uilla dioecesis oppidum castellum territorium
+cbow_plain,5,ciuitas,16,10,6,urbs insula uilla oppidum regio castellum,urbs prouincia regio hierosolyma insula oppidum dioecesis uilla castellum territorium
+cbow_plain,5,ciuitas,17,10,6,urbs insula oppidum castrum regio castellum,urbs regio prouincia insula hierosolyma castrum oppidum sicilia dioecesis castellum
+cbow_plain,5,ciuitas,18,10,6,urbs insula uilla oppidum castrum regio,urbs hierosolyma prouincia regio dioecesis castrum insula oppidum uilla parochia
+cbow_plain,5,ciuitas,19,10,6,urbs insula oppidum castrum regio castellum,urbs prouincia regio hierosolyma insula oppidum castellum castrum dioecesis parochia
+cbow_plain,5,ciuitas,20,10,6,urbs insula uilla oppidum regio castellum,urbs regio dioecesis prouincia oppidum hierosolyma castellum uilla insula territorium
+cbow_plain,5,ciuitas,21,10,6,urbs insula uilla oppidum castrum regio,urbs regio prouincia oppidum insula hierosolyma castrum dioecesis parochia uilla
+cbow_plain,5,ciuitas,22,10,6,urbs insula uilla oppidum regio castellum,urbs prouincia hierosolyma regio oppidum insula territorium castellum uilla sicilia
+cbow_plain,5,ciuitas,23,10,6,urbs insula uilla oppidum castrum regio,urbs regio insula hierosolyma prouincia oppidum castrum parochia dioecesis uilla
+cbow_plain,5,ciuitas,24,10,6,urbs insula oppidum castrum regio castellum,urbs regio prouincia hierosolyma insula castellum castrum oppidum parochia dioecesis
+cbow_plain,5,ciuitas,25,10,6,urbs insula uilla oppidum castrum regio,urbs regio hierosolyma uilla prouincia oppidum insula dioecesis territorium castrum
+cbow_plain,5,pontifex,1,9,1,sacerdos,praesul antistes sacerdos episcopus archiepiscopus stephanus seuerinus archediaconus papa
+cbow_plain,5,pontifex,2,9,1,sacerdos,antistes praesul sacerdos archiepiscopus stephanus seuerinus agathon laurentius papa
+cbow_plain,5,pontifex,3,9,1,sacerdos,antistes praesul sacerdos episcopus archiepiscopus archediaconus presbyter agathon papa
+cbow_plain,5,pontifex,4,9,1,sacerdos,antistes sacerdos praesul seuerinus archiepiscopus papa stephanus ueneratio episcopus
+cbow_plain,5,pontifex,5,9,1,sacerdos,antistes praesul sacerdos episcopus archiepiscopus presbyter papa stephanus archediaconus
+cbow_plain,5,pontifex,6,9,1,sacerdos,antistes praesul sacerdos archiepiscopus episcopus agathon stephanus dionysius papa
+cbow_plain,5,pontifex,7,9,1,sacerdos,antistes praesul sacerdos archiepiscopus archediaconus episcopus papa agathon stephanus
+cbow_plain,5,pontifex,8,9,1,sacerdos,antistes praesul sacerdos archiepiscopus episcopus archediaconus antista dionysius stephanus
+cbow_plain,5,pontifex,9,9,1,sacerdos,antistes praesul sacerdos archiepiscopus stephanus seuerinus episcopus ueneratio papa
+cbow_plain,5,pontifex,10,9,1,sacerdos,antistes praesul sacerdos archiepiscopus episcopus seuerinus stephanus presbyter papa
+cbow_plain,5,pontifex,11,9,1,sacerdos,antistes sacerdos praesul stephanus seuerinus episcopus archiepiscopus dionysius laurentius
+cbow_plain,5,pontifex,12,9,1,sacerdos,antistes praesul sacerdos episcopus agathon archiepiscopus archediaconus papa stephanus
+cbow_plain,5,pontifex,13,9,1,sacerdos,antistes praesul sacerdos archiepiscopus stephanus episcopus agathon laurentius ueneratio
+cbow_plain,5,pontifex,14,9,1,sacerdos,antistes praesul sacerdos archiepiscopus episcopus seuerinus stephanus presbyter dionysius
+cbow_plain,5,pontifex,15,9,1,sacerdos,antistes praesul sacerdos archiepiscopus episcopus stephanus metropolitanus dionysius seuerinus
+cbow_plain,5,pontifex,16,9,1,sacerdos,praesul antistes sacerdos archiepiscopus episcopus papa seuerinus stephanus archediaconus
+cbow_plain,5,pontifex,17,9,1,sacerdos,antistes praesul sacerdos episcopus stephanus seuerinus papa archiepiscopus ueneratio
+cbow_plain,5,pontifex,18,9,1,sacerdos,praesul antistes sacerdos agathon archiepiscopus seuerinus episcopus diaconus modoaldus
+cbow_plain,5,pontifex,19,9,1,sacerdos,praesul antistes sacerdos episcopus archiepiscopus stephanus papa archediaconus seuerinus
+cbow_plain,5,pontifex,20,9,1,sacerdos,praesul antistes sacerdos episcopus papa modoaldus seuerinus archiepiscopus stephanus
+cbow_plain,5,pontifex,21,9,1,sacerdos,antistes praesul sacerdos episcopus archiepiscopus meletius papa seuerinus patronus
+cbow_plain,5,pontifex,22,9,1,sacerdos,antistes sacerdos praesul episcopus archiepiscopus stephanus patronus meletius agathon
+cbow_plain,5,pontifex,23,9,1,sacerdos,antistes praesul sacerdos archediaconus archiepiscopus seuerinus antista praedecessor stephanus
+cbow_plain,5,pontifex,24,9,1,sacerdos,antistes praesul sacerdos agathon archiepiscopus seuerinus episcopus stephanus ueneratio
+cbow_plain,5,pontifex,25,9,1,sacerdos,antistes praesul sacerdos archiepiscopus episcopus papa stephanus archediaconus seuerinus
+cbow_plain,5,potestas,1,10,0,,dominatio potentia dignitas libertas principatus dominor licentia creatura arbitrium dominatus
+cbow_plain,5,potestas,2,10,0,,dominatio potentia principatus libertas dignitas dominor arbitrium licentia dominatus maiestas
+cbow_plain,5,potestas,3,10,0,,potentia dignitas dominatio principatus arbitrium licentia dominatus creatura dominor auctoritas
+cbow_plain,5,potestas,4,10,0,,potentia dominatio licentia dignitas dominatus arbitrium libertas dominor potens uoluntas
+cbow_plain,5,potestas,5,10,0,,dominatio potentia dignitas principatus dominatus licentia potens creatura maiestas dominor
+cbow_plain,5,potestas,6,10,0,,dominatio potentia dignitas principatus libertas licentia arbitrium dominor potens maiestas
+cbow_plain,5,potestas,7,10,0,,dominatio potentia dignitas principatus libertas licentia dominor arbitrium dominatus maiestas
+cbow_plain,5,potestas,8,10,0,,dominatio potentia dignitas principatus licentia arbitrium libertas dominatus dominor uoluntas
+cbow_plain,5,potestas,9,10,0,,potentia dominatio dignitas licentia arbitrium principatus potens dominor creatura maiestas
+cbow_plain,5,potestas,10,10,0,,potentia dominatio dignitas dominatus principatus licentia dominor arbitrium maiestas uoluntas
+cbow_plain,5,potestas,11,10,0,,potentia dominatio dignitas principatus dominatus libertas dominor licentia creatura maiestas
+cbow_plain,5,potestas,12,10,0,,potentia dominatio dignitas principatus dominor potens creatura dominium libertas dominatus
+cbow_plain,5,potestas,13,10,0,,dominatio potentia principatus dignitas libertas licentia dominatus potens dominor creatura
+cbow_plain,5,potestas,14,10,0,,dominatio potentia dignitas principatus dominor dominatus libertas creatura arbitrium maiestas
+cbow_plain,5,potestas,15,10,0,,potentia dominatio dignitas principatus libertas licentia dominor creatura maiestas arbitrium
+cbow_plain,5,potestas,16,10,0,,dominatio potentia principatus dignitas dominor libertas licentia dominatus dominium creatura
+cbow_plain,5,potestas,17,10,0,,dominatio potentia dignitas licentia principatus potens creatura libertas dominatus dominor
+cbow_plain,5,potestas,18,10,0,,potentia dignitas dominatio libertas licentia arbitrium principatus dominatus dominor creatura
+cbow_plain,5,potestas,19,10,0,,dignitas potentia dominatio principatus dominor licentia maiestas creatura potens arbitrium
+cbow_plain,5,potestas,20,10,0,,potentia dominatio principatus potens dignitas licentia dominor libertas uoluntas maiestas
+cbow_plain,5,potestas,21,10,0,,dominatio potentia dignitas principatus dominor arbitrium licentia maiestas dominium libertas
+cbow_plain,5,potestas,22,10,0,,dominatio dignitas potentia principatus licentia arbitrium libertas dominatus dominium potens
+cbow_plain,5,potestas,23,10,0,,potentia dominatio dignitas dominor principatus creatura dominatus licentia maiestas dominium
+cbow_plain,5,potestas,24,10,0,,potentia dignitas dominatio principatus dominatus licentia dominor arbitrium potens creatura
+cbow_plain,5,potestas,25,10,0,,dignitas potentia dominatio licentia potens principatus libertas dominium creatura dominor
+cbow_plain,50,ciuitas,1,10,6,urbs insula uilla oppidum regio castellum,urbs hierosolyma regio prouincia oppidum insula territorium castellum uilla dioecesis
+cbow_plain,50,ciuitas,2,10,5,urbs insula uilla oppidum regio,urbs prouincia regio oppidum territorium insula hierosolyma uilla dioecesis sicilia
+cbow_plain,50,ciuitas,3,10,5,urbs insula uilla oppidum regio,urbs insula prouincia regio hierosolyma oppidum dioecesis sicilia territorium uilla
+cbow_plain,50,ciuitas,4,10,7,urbs insula uilla oppidum castrum regio castellum,urbs hierosolyma prouincia regio insula castellum uilla oppidum dioecesis castrum
+cbow_plain,50,ciuitas,5,10,6,urbs insula uilla oppidum castrum regio,urbs regio prouincia hierosolyma uilla castrum dioecesis oppidum insula territorium
+cbow_plain,50,ciuitas,6,10,6,urbs insula uilla oppidum regio castellum,urbs prouincia hierosolyma insula regio uilla oppidum castellum dioecesis parochia
+cbow_plain,50,ciuitas,7,10,6,urbs insula uilla oppidum castrum regio,urbs prouincia regio oppidum hierosolyma insula castrum dioecesis uilla territorium
+cbow_plain,50,ciuitas,8,10,5,urbs insula oppidum castrum regio,urbs regio prouincia castrum hierosolyma oppidum insula parochia dioecesis basilica
+cbow_plain,50,ciuitas,9,10,6,urbs insula uilla oppidum castrum regio,urbs prouincia regio insula oppidum uilla hierosolyma dioecesis castrum territorium
+cbow_plain,50,ciuitas,10,10,5,urbs insula oppidum regio castellum,urbs regio prouincia oppidum hierosolyma domus castellum dioecesis insula parochia
+cbow_plain,50,ciuitas,11,10,5,urbs insula oppidum regio castellum,urbs hierosolyma prouincia regio insula oppidum castellum sicilia dioecesis domus
+cbow_plain,50,ciuitas,12,10,7,urbs insula uilla oppidum castrum regio castellum,urbs hierosolyma prouincia regio insula dioecesis uilla castrum castellum oppidum
+cbow_plain,50,ciuitas,13,10,5,urbs insula oppidum regio castellum,urbs prouincia regio insula hierosolyma dioecesis oppidum castellum territorium parochia
+cbow_plain,50,ciuitas,14,10,6,urbs insula uilla oppidum castrum regio,urbs prouincia regio hierosolyma oppidum castrum insula dioecesis uilla parochia
+cbow_plain,50,ciuitas,15,10,6,urbs insula uilla oppidum regio castellum,urbs prouincia hierosolyma regio insula uilla dioecesis oppidum castellum territorium
+cbow_plain,50,ciuitas,16,10,6,urbs insula uilla oppidum regio castellum,urbs prouincia regio hierosolyma insula oppidum dioecesis uilla castellum territorium
+cbow_plain,50,ciuitas,17,10,6,urbs insula oppidum castrum regio castellum,urbs regio prouincia insula hierosolyma castrum oppidum sicilia dioecesis castellum
+cbow_plain,50,ciuitas,18,10,6,urbs insula uilla oppidum castrum regio,urbs hierosolyma prouincia regio dioecesis castrum insula oppidum uilla parochia
+cbow_plain,50,ciuitas,19,10,6,urbs insula oppidum castrum regio castellum,urbs prouincia regio hierosolyma insula oppidum castellum castrum dioecesis parochia
+cbow_plain,50,ciuitas,20,10,6,urbs insula uilla oppidum regio castellum,urbs regio dioecesis prouincia oppidum hierosolyma castellum uilla insula territorium
+cbow_plain,50,ciuitas,21,10,6,urbs insula uilla oppidum castrum regio,urbs regio prouincia oppidum insula hierosolyma castrum dioecesis parochia uilla
+cbow_plain,50,ciuitas,22,10,6,urbs insula uilla oppidum regio castellum,urbs prouincia hierosolyma regio oppidum insula territorium castellum uilla sicilia
+cbow_plain,50,ciuitas,23,10,6,urbs insula uilla oppidum castrum regio,urbs regio insula hierosolyma prouincia oppidum castrum parochia dioecesis uilla
+cbow_plain,50,ciuitas,24,10,6,urbs insula oppidum castrum regio castellum,urbs regio prouincia hierosolyma insula castellum castrum oppidum parochia dioecesis
+cbow_plain,50,ciuitas,25,10,6,urbs insula uilla oppidum castrum regio,urbs regio hierosolyma uilla prouincia oppidum insula dioecesis territorium castrum
+cbow_plain,50,pontifex,1,9,1,sacerdos,praesul antistes sacerdos episcopus archiepiscopus stephanus seuerinus archediaconus papa
+cbow_plain,50,pontifex,2,9,1,sacerdos,antistes praesul sacerdos archiepiscopus stephanus seuerinus laurentius papa episcopus
+cbow_plain,50,pontifex,3,9,1,sacerdos,antistes praesul sacerdos episcopus archiepiscopus archediaconus presbyter papa praedecessor
+cbow_plain,50,pontifex,4,9,1,sacerdos,antistes sacerdos praesul seuerinus archiepiscopus papa stephanus ueneratio episcopus
+cbow_plain,50,pontifex,5,9,1,sacerdos,antistes praesul sacerdos episcopus archiepiscopus presbyter papa stephanus archediaconus
+cbow_plain,50,pontifex,6,9,1,sacerdos,antistes praesul sacerdos archiepiscopus episcopus stephanus dionysius papa seuerinus
+cbow_plain,50,pontifex,7,9,1,sacerdos,antistes praesul sacerdos archiepiscopus archediaconus episcopus papa stephanus praedecessor
+cbow_plain,50,pontifex,8,9,1,sacerdos,antistes praesul sacerdos archiepiscopus episcopus archediaconus dionysius stephanus papa
+cbow_plain,50,pontifex,9,9,1,sacerdos,antistes praesul sacerdos archiepiscopus stephanus seuerinus episcopus ueneratio papa
+cbow_plain,50,pontifex,10,9,1,sacerdos,antistes praesul sacerdos archiepiscopus episcopus seuerinus stephanus presbyter papa
+cbow_plain,50,pontifex,11,9,1,sacerdos,antistes sacerdos praesul stephanus seuerinus episcopus archiepiscopus dionysius laurentius
+cbow_plain,50,pontifex,12,9,1,sacerdos,antistes praesul sacerdos episcopus archiepiscopus archediaconus papa stephanus seuerinus
+cbow_plain,50,pontifex,13,9,1,sacerdos,antistes praesul sacerdos archiepiscopus stephanus episcopus laurentius ueneratio seuerinus
+cbow_plain,50,pontifex,14,9,1,sacerdos,antistes praesul sacerdos archiepiscopus episcopus seuerinus stephanus presbyter dionysius
+cbow_plain,50,pontifex,15,9,1,sacerdos,antistes praesul sacerdos archiepiscopus episcopus stephanus metropolitanus dionysius seuerinus
+cbow_plain,50,pontifex,16,9,1,sacerdos,praesul antistes sacerdos archiepiscopus episcopus papa seuerinus stephanus archediaconus
+cbow_plain,50,pontifex,17,9,1,sacerdos,antistes praesul sacerdos episcopus stephanus seuerinus papa archiepiscopus ueneratio
+cbow_plain,50,pontifex,18,9,1,sacerdos,praesul antistes sacerdos archiepiscopus seuerinus episcopus diaconus dionysius presbyter
+cbow_plain,50,pontifex,19,9,1,sacerdos,praesul antistes sacerdos episcopus archiepiscopus stephanus papa archediaconus seuerinus
+cbow_plain,50,pontifex,20,9,1,sacerdos,praesul antistes sacerdos episcopus papa seuerinus archiepiscopus stephanus patronus
+cbow_plain,50,pontifex,21,9,1,sacerdos,antistes praesul sacerdos episcopus archiepiscopus papa seuerinus patronus archediaconus
+cbow_plain,50,pontifex,22,9,1,sacerdos,antistes sacerdos praesul episcopus archiepiscopus stephanus patronus dionysius seuerinus
+cbow_plain,50,pontifex,23,9,1,sacerdos,antistes praesul sacerdos archediaconus archiepiscopus seuerinus praedecessor stephanus episcopus
+cbow_plain,50,pontifex,24,9,1,sacerdos,antistes praesul sacerdos archiepiscopus seuerinus episcopus stephanus ueneratio dionysius
+cbow_plain,50,pontifex,25,9,1,sacerdos,antistes praesul sacerdos archiepiscopus episcopus papa stephanus archediaconus seuerinus
+cbow_plain,50,potestas,1,10,1,ius,dominatio potentia dignitas libertas principatus dominor licentia creatura arbitrium ius
+cbow_plain,50,potestas,2,10,1,ius,dominatio potentia principatus libertas dignitas dominor arbitrium licentia maiestas ius
+cbow_plain,50,potestas,3,10,0,,potentia dignitas dominatio principatus arbitrium licentia creatura dominor auctoritas potens
+cbow_plain,50,potestas,4,10,0,,potentia dominatio licentia dignitas arbitrium libertas dominor potens uoluntas principatus
+cbow_plain,50,potestas,5,10,0,,dominatio potentia dignitas principatus licentia potens creatura maiestas dominor libertas
+cbow_plain,50,potestas,6,10,0,,dominatio potentia dignitas principatus libertas licentia arbitrium dominor potens maiestas
+cbow_plain,50,potestas,7,10,0,,dominatio potentia dignitas principatus libertas licentia dominor arbitrium maiestas honor
+cbow_plain,50,potestas,8,10,0,,dominatio potentia dignitas principatus licentia arbitrium libertas dominor uoluntas creatura
+cbow_plain,50,potestas,9,10,0,,potentia dominatio dignitas licentia arbitrium principatus potens dominor creatura maiestas
+cbow_plain,50,potestas,10,10,0,,potentia dominatio dignitas principatus licentia dominor arbitrium maiestas uoluntas libertas
+cbow_plain,50,potestas,11,10,0,,potentia dominatio dignitas principatus libertas dominor licentia creatura maiestas arbitrium
+cbow_plain,50,potestas,12,10,0,,potentia dominatio dignitas principatus dominor potens creatura dominium libertas maiestas
+cbow_plain,50,potestas,13,10,0,,dominatio potentia principatus dignitas libertas licentia potens dominor creatura maiestas
+cbow_plain,50,potestas,14,10,0,,dominatio potentia dignitas principatus dominor libertas creatura arbitrium maiestas dominium
+cbow_plain,50,potestas,15,10,0,,potentia dominatio dignitas principatus libertas licentia dominor creatura maiestas arbitrium
+cbow_plain,50,potestas,16,10,0,,dominatio potentia principatus dignitas dominor libertas licentia dominium creatura maiestas
+cbow_plain,50,potestas,17,10,0,,dominatio potentia dignitas licentia principatus potens creatura libertas dominor arbitrium
+cbow_plain,50,potestas,18,10,0,,potentia dignitas dominatio libertas licentia arbitrium principatus dominor creatura uoluntas
+cbow_plain,50,potestas,19,10,0,,dignitas potentia dominatio principatus dominor licentia maiestas creatura potens arbitrium
+cbow_plain,50,potestas,20,10,0,,potentia dominatio principatus potens dignitas licentia dominor libertas uoluntas maiestas
+cbow_plain,50,potestas,21,10,0,,dominatio potentia dignitas principatus dominor arbitrium licentia maiestas dominium libertas
+cbow_plain,50,potestas,22,10,0,,dominatio dignitas potentia principatus licentia arbitrium libertas dominium potens dominor
+cbow_plain,50,potestas,23,10,1,ius,potentia dominatio dignitas dominor principatus creatura licentia maiestas dominium ius
+cbow_plain,50,potestas,24,10,0,,potentia dignitas dominatio principatus licentia dominor arbitrium potens creatura maiestas
+cbow_plain,50,potestas,25,10,0,,dignitas potentia dominatio licentia potens principatus libertas dominium creatura dominor
+sg_plain,5,ciuitas,1,10,2,urbs regio,urbs prouincia metropolis pentapolis dioecesis hierosolyma carnotina palaestina regio beneuentanus
+sg_plain,5,ciuitas,2,10,2,urbs regio,urbs prouincia constantinopoleus metropolis palaestina hierosolyma edessa alexandria regio carnotina
+sg_plain,5,ciuitas,3,10,2,urbs regio,urbs metropolis prouincia hierosolyma pentapolis regio palaestina ciuis neapolis ciuitatula
+sg_plain,5,ciuitas,4,10,1,urbs,urbs prouincia metropolis dioecesis hierosolyma carnotina pentapolis ecclesia sebastia andecauis
+sg_plain,5,ciuitas,5,10,3,urbs oppidum regio,urbs prouincia metropolis hierosolyma dioecesis sebastia oppidum regio pentapolis palaestina
+sg_plain,5,ciuitas,6,10,3,urbs oppidum regio,urbs prouincia metropolis dioecesis hierosolyma carnotina pentapolis regio sebastia oppidum
+sg_plain,5,ciuitas,7,10,2,urbs regio,urbs prouincia hierosolyma metropolis regio dioecesis ecclesia pentapolis palaestina constantinopoleus
+sg_plain,5,ciuitas,8,10,3,urbs oppidum regio,urbs prouincia metropolis dioecesis hierosolyma oppidum pentapolis palaestina regio sebastia
+sg_plain,5,ciuitas,9,10,3,urbs oppidum regio,urbs metropolis prouincia hierosolyma dioecesis regio camaracensis oppidum habitator beneuentanus
+sg_plain,5,ciuitas,10,10,3,urbs oppidum regio,urbs prouincia metropolis dioecesis oppidum carnotina regio andecauis hierosolyma ecclesia
+sg_plain,5,ciuitas,11,10,2,urbs oppidum,urbs prouincia hierosolyma metropolis ciuitatula pentapolis sebastia carnotina oppidum ecclesia
+sg_plain,5,ciuitas,12,10,3,urbs castrum regio,urbs prouincia metropolis hierosolyma regio sebastia pentapolis carnotina edessa castrum
+sg_plain,5,ciuitas,13,10,2,urbs oppidum,urbs prouincia metropolis hierosolyma edessa dioecesis constantinopoleus pentapolis ciuitatula oppidum
+sg_plain,5,ciuitas,14,10,3,urbs oppidum regio,urbs prouincia metropolis carnotina alexandria regio neapolitana ecclesia dioecesis oppidum
+sg_plain,5,ciuitas,15,10,3,urbs oppidum regio,urbs prouincia metropolis oppidum pentapolis dioecesis sebastia regio carnotina hierosolyma
+sg_plain,5,ciuitas,16,10,3,urbs oppidum regio,urbs prouincia metropolis regio sebastia apamia oppidum hierosolyma edessa cyrene
+sg_plain,5,ciuitas,17,10,2,urbs regio,urbs prouincia metropolis hierosolyma ecclesia regio sebastia suburbanus constantinopoleus carnotina
+sg_plain,5,ciuitas,18,10,3,urbs oppidum castrum,urbs prouincia hierosolyma metropolis castrum oppidum suburbanum ciuis neapolis carnotina
+sg_plain,5,ciuitas,19,10,2,urbs regio,urbs prouincia hierosolyma metropolis alexandria dioecesis sebastia pentapolis palaestina regio
+sg_plain,5,ciuitas,20,10,3,urbs oppidum regio,urbs prouincia metropolis regio carnotina oppidum palaestina hierosolyma sebastia neapolitana
+sg_plain,5,ciuitas,21,10,1,urbs,urbs prouincia metropolis hierosolyma sebastia neapolitana pentapolis ecclesia apamia constantinopoleus
+sg_plain,5,ciuitas,22,10,1,urbs,urbs prouincia metropolis dioecesis sebastia ecclesia neapolitana apamia palaestina camaracensis
+sg_plain,5,ciuitas,23,10,1,urbs,urbs metropolis prouincia hierosolyma suburbanum neapolis beneuentanus sebastia pentapolis carnotina
+sg_plain,5,ciuitas,24,10,2,urbs regio,urbs prouincia metropolis carnotina regio hierosolyma pentapolis suburbanum sebastia dioecesis
+sg_plain,5,ciuitas,25,10,2,urbs regio,urbs prouincia hierosolyma metropolis pentapolis carnotina regio suburbanum syria ciuitatula
+sg_plain,5,pontifex,1,9,1,sacerdos,sacerdos praesul uedastus episcopus antistes presbyter arnulfus archiepiscopus treuirensis
+sg_plain,5,pontifex,2,9,1,sacerdos,sacerdos antistes treuirensis praesul eboracus presbyter arnulfus antista uedastus
+sg_plain,5,pontifex,3,9,1,sacerdos,sacerdos praesul antistes treuerensis eboracus turoni presbyter uedastus arnulfus
+sg_plain,5,pontifex,4,9,1,sacerdos,sacerdos antistes praesul episcopus presbyter eboracus turoni antista treuerensis
+sg_plain,5,pontifex,5,9,1,sacerdos,sacerdos praesul antistes episcopus turoni treuirensis arnulfus eboracus presbyter
+sg_plain,5,pontifex,6,9,1,sacerdos,sacerdos antistes praesul episcopus presbyter turoni treuirensis archiepiscopus treuerensis
+sg_plain,5,pontifex,7,9,1,sacerdos,sacerdos antistes praesul presbyter treuerensis arnulfus mettensis episcopus archiepiscopus
+sg_plain,5,pontifex,8,9,1,sacerdos,sacerdos antistes praesul uedastus treuirensis episcopus treuerensis archiepiscopus simphorianus
+sg_plain,5,pontifex,9,9,1,sacerdos,sacerdos antistes praesul episcopus presbyter turoni treuirensis arnulfus uedastus
+sg_plain,5,pontifex,10,9,1,sacerdos,sacerdos antistes praesul episcopus treuirensis antista treuerensis presbyter abbo
+sg_plain,5,pontifex,11,9,1,sacerdos,sacerdos antistes praesul episcopus turoni treuerensis arnulfus agathon presbyter
+sg_plain,5,pontifex,12,9,1,sacerdos,sacerdos antistes praesul episcopus treuerensis treuirensis arnulfus presbyter onia
+sg_plain,5,pontifex,13,9,1,sacerdos,sacerdos antistes praesul uedastus turoni arnulfus treuirensis eboracus onias
+sg_plain,5,pontifex,14,9,1,sacerdos,sacerdos antistes episcopus presbyter praesul antista modoaldus uedastus quiescentia
+sg_plain,5,pontifex,15,9,1,sacerdos,sacerdos antistes praesul uedastus episcopus arnulfus treuerensis eboracus treuirensis
+sg_plain,5,pontifex,16,9,1,sacerdos,sacerdos antistes praesul episcopus eboracus turoni treuirensis treuerensis uedastus
+sg_plain,5,pontifex,17,9,1,sacerdos,sacerdos antistes treuerensis treuirensis praesul presbyter magnericus uedastus onias
+sg_plain,5,pontifex,18,9,1,sacerdos,sacerdos praesul episcopus antistes treuerensis treuirensis turoni simphorianus presbyter
+sg_plain,5,pontifex,19,9,1,sacerdos,sacerdos antistes uedastus episcopus treuerensis presbyter syluester praesul treuirensis
+sg_plain,5,pontifex,20,9,1,sacerdos,sacerdos antistes praesul presbyter turoni uedastus episcopus papa treuirensis
+sg_plain,5,pontifex,21,9,1,sacerdos,sacerdos antistes praesul episcopus uedastus presbyter agathon treuerensis mettensis
+sg_plain,5,pontifex,22,9,1,sacerdos,sacerdos antistes praesul episcopus treuirensis treuerensis presbyter turoni uedastus
+sg_plain,5,pontifex,23,9,1,sacerdos,sacerdos antistes praesul arnulfus episcopus archiepiscopus uedastus turoni simphorianus
+sg_plain,5,pontifex,24,9,1,sacerdos,sacerdos antistes praesul episcopus treuerensis treuirensis presbyter uedastus antista
+sg_plain,5,pontifex,25,9,1,sacerdos,sacerdos antistes uedastus eboracus praesul episcopus archiepiscopus presbyter antista
+sg_plain,5,potestas,1,10,0,,dominatio pontificium potentia terrigenus principatus dignitas iudiciarius dispensatorius coaeternitas principor
+sg_plain,5,potestas,2,10,0,,dominatio pontificium potentia principor principatus terrigenus dominor arbitrium coaeternitas dominatus
+sg_plain,5,potestas,3,10,0,,dominatio pontificium principor dignitas potentia iudiciarius principatus dominatus iurisdictio terrigenus
+sg_plain,5,potestas,4,10,0,,dominatio potentia pontificium dominatus dignitas terrigenus actu principor coaeternitas permissio
+sg_plain,5,potestas,5,10,0,,dominatio principor potentia pontificium iudiciarius dignitas iurisdictio dominatus actu principatus
+sg_plain,5,potestas,6,10,0,,dominatio pontificium potentia permissio actu imperans dominatus coaeternitas possidens iudiciarius
+sg_plain,5,potestas,7,10,0,,potentia dominatio dignitas pontificium principatus coaeternitas terrigenus actu maiestas iudiciarius
+sg_plain,5,potestas,8,10,0,,dominatio pontificium potentia principor dominatus terrigenus dignitas iudiciarius principatus actu
+sg_plain,5,potestas,9,10,0,,dominatio potentia principatus pontificium principor dominatus iudiciarius actu dignitas maiestas
+sg_plain,5,potestas,10,10,0,,dominatio pontificium potentia terrigenus principor dominatus dignitas iudiciarius iurisdictio dispensatorius
+sg_plain,5,potestas,11,10,0,,dominatio pontificium principatus potentia principor dominatus actu iudiciarius imperturbabilis dignitas
+sg_plain,5,potestas,12,10,0,,principor potentia dominatio dignitas principatus iudiciarius coaeternitas pontificium dominatus maiestas
+sg_plain,5,potestas,13,10,0,,dominatio potentia principatus dignitas principor dominatus terrigenus pontificium coaeternitas imperturbabilis
+sg_plain,5,potestas,14,10,0,,dominatio pontificium potentia iudiciarius dignitas dominatus principor principatus permissio terrigenus
+sg_plain,5,potestas,15,10,0,,potentia dominatio dominatus principatus pontificium principor arbitrium terrigenus tribunicius iurisdictio
+sg_plain,5,potestas,16,10,0,,dominatio pontificium potentia dignitas iudiciarius coaeternitas principor actu iurisdictio terrigenus
+sg_plain,5,potestas,17,10,0,,pontificium dominatio principatus dominatus potentia principor dignitas iudiciarius actu iurisdictio
+sg_plain,5,potestas,18,10,0,,pontificium dominatio potentia dominatus principatus actu terrigenus iudiciarius dispectus dignitas
+sg_plain,5,potestas,19,10,0,,dominatio pontificium principor potentia coaeternitas principatus dominatus iudiciarius dignitas actu
+sg_plain,5,potestas,20,10,0,,dominatio pontificium potentia principor principatus dignitas terrigenus uoluntas dispensatorius iudiciarius
+sg_plain,5,potestas,21,10,0,,potentia dominatio pontificium principor coaeternitas dignitas iudiciarius actu dominatus supernas
+sg_plain,5,potestas,22,10,0,,dominatio pontificium dominatus potentia principor principatus iudiciarius dignitas terrigenus maiestas
+sg_plain,5,potestas,23,10,0,,dominatio potentia pontificium dignitas principatus iudiciarius actu principor dominatus tribunicius
+sg_plain,5,potestas,24,10,0,,dominatio potentia pontificium principatus dignitas dominatus principor dispensatorius actu terrigenus
+sg_plain,5,potestas,25,10,0,,dominatio potentia principor dignitas pontificium dominatus permissio coaeternitas principatus dispensatorius
+sg_plain,50,ciuitas,1,10,3,urbs oppidum regio,urbs prouincia metropolis dioecesis hierosolyma palaestina regio syria oppidum ciuis
+sg_plain,50,ciuitas,2,10,3,urbs insula regio,urbs prouincia metropolis palaestina hierosolyma alexandria regio dioecesis ecclesia insula
+sg_plain,50,ciuitas,3,10,3,urbs castrum regio,urbs metropolis prouincia hierosolyma regio palaestina ciuis ecclesia dioecesis castrum
+sg_plain,50,ciuitas,4,10,2,urbs castrum,urbs prouincia metropolis dioecesis hierosolyma ecclesia palaestina castrum alexandria tyros
+sg_plain,50,ciuitas,5,10,3,urbs oppidum regio,urbs prouincia metropolis hierosolyma dioecesis oppidum regio palaestina ecclesia syracusanus
+sg_plain,50,ciuitas,6,10,3,urbs oppidum regio,urbs prouincia metropolis dioecesis hierosolyma regio oppidum ecclesia toronicus syria
+sg_plain,50,ciuitas,7,10,3,urbs oppidum regio,urbs prouincia hierosolyma metropolis regio dioecesis ecclesia palaestina oppidum tyros
+sg_plain,50,ciuitas,8,10,3,urbs oppidum regio,urbs prouincia metropolis dioecesis hierosolyma oppidum palaestina regio ecclesia tyros
+sg_plain,50,ciuitas,9,10,4,urbs oppidum castrum regio,urbs metropolis prouincia hierosolyma dioecesis regio oppidum habitator castrum ciuis
+sg_plain,50,ciuitas,10,10,3,urbs oppidum regio,urbs prouincia metropolis dioecesis oppidum regio hierosolyma ecclesia parochia habitator
+sg_plain,50,ciuitas,11,10,3,urbs oppidum regio,urbs prouincia hierosolyma metropolis oppidum ecclesia syracusanus regio dioecesis alexandria
+sg_plain,50,ciuitas,12,10,4,urbs castrum regio castellum,urbs prouincia metropolis hierosolyma regio castrum ecclesia dioecesis castellum palaestina
+sg_plain,50,ciuitas,13,10,2,urbs oppidum,urbs prouincia metropolis hierosolyma dioecesis oppidum ecclesia syria palaestina syracusanus
+sg_plain,50,ciuitas,14,10,3,urbs oppidum regio,urbs prouincia metropolis alexandria regio ecclesia dioecesis oppidum syracusanus sicilia
+sg_plain,50,ciuitas,15,10,4,urbs oppidum regio castellum,urbs prouincia metropolis oppidum dioecesis regio hierosolyma syria tyros castellum
+sg_plain,50,ciuitas,16,10,4,urbs oppidum castrum regio,urbs prouincia metropolis regio oppidum hierosolyma dioecesis ciuis palaestina castrum
+sg_plain,50,ciuitas,17,10,4,urbs oppidum regio castellum,urbs prouincia metropolis hierosolyma ecclesia regio syria dioecesis oppidum castellum
+sg_plain,50,ciuitas,18,10,5,urbs oppidum castrum regio castellum,urbs prouincia hierosolyma metropolis castrum oppidum ciuis castellum regio syracusanus
+sg_plain,50,ciuitas,19,10,2,urbs regio,urbs prouincia hierosolyma metropolis alexandria dioecesis palaestina regio arelatensis ecclesia
+sg_plain,50,ciuitas,20,10,4,urbs oppidum regio castellum,urbs prouincia metropolis regio oppidum palaestina hierosolyma castellum syria dioecesis
+sg_plain,50,ciuitas,21,10,3,urbs oppidum regio,urbs prouincia metropolis hierosolyma ecclesia palaestina dioecesis regio oppidum syria
+sg_plain,50,ciuitas,22,10,2,urbs regio,urbs prouincia metropolis dioecesis ecclesia palaestina regio hierosolyma habitator arelatensis
+sg_plain,50,ciuitas,23,10,3,urbs oppidum regio,urbs metropolis prouincia hierosolyma dioecesis oppidum palaestina regio syracusanus ciuis
+sg_plain,50,ciuitas,24,10,4,urbs oppidum castrum regio,urbs prouincia metropolis regio hierosolyma dioecesis palaestina ecclesia oppidum castrum
+sg_plain,50,ciuitas,25,10,3,urbs oppidum regio,urbs prouincia hierosolyma metropolis regio syria tyros oppidum palaestina dioecesis
+sg_plain,50,pontifex,1,9,1,sacerdos,sacerdos praesul episcopus antistes presbyter archiepiscopus papa wilfridus archediaconus
+sg_plain,50,pontifex,2,9,1,sacerdos,sacerdos antistes praesul presbyter episcopus pontificalis archediaconus archiepiscopus rex
+sg_plain,50,pontifex,3,9,1,sacerdos,sacerdos praesul antistes presbyter episcopus papa archiepiscopus festiuitas archediaconus
+sg_plain,50,pontifex,4,9,2,sacerdos princeps,sacerdos antistes praesul episcopus presbyter rex princeps diacon episcopalis
+sg_plain,50,pontifex,5,9,1,sacerdos,sacerdos praesul antistes episcopus presbyter archiepiscopus festiuitas papa archediaconus
+sg_plain,50,pontifex,6,9,2,sacerdos princeps,sacerdos antistes praesul episcopus presbyter archiepiscopus princeps diaconus rex
+sg_plain,50,pontifex,7,9,1,sacerdos,sacerdos antistes praesul presbyter episcopus archiepiscopus metropolitanus diaconus papa
+sg_plain,50,pontifex,8,9,2,sacerdos princeps,sacerdos antistes praesul episcopus archiepiscopus presbyter princeps archediaconus papa
+sg_plain,50,pontifex,9,9,2,sacerdos princeps,sacerdos antistes praesul episcopus presbyter rex princeps metropolitanus pontificatus
+sg_plain,50,pontifex,10,9,2,sacerdos princeps,sacerdos antistes praesul episcopus presbyter metropolitanus princeps archiepiscopus episcopalis
+sg_plain,50,pontifex,11,9,1,sacerdos,sacerdos antistes praesul episcopus presbyter papa regina rex archiepiscopus
+sg_plain,50,pontifex,12,9,2,sacerdos princeps,sacerdos antistes praesul episcopus presbyter archiepiscopus rex princeps apostolicus
+sg_plain,50,pontifex,13,9,1,sacerdos,sacerdos antistes praesul episcopus archiepiscopus pontificatus metropolitanus episcopalis pontificalis
+sg_plain,50,pontifex,14,9,1,sacerdos,sacerdos antistes episcopus presbyter praesul archiepiscopus archediaconus wilfridus ueneratio
+sg_plain,50,pontifex,15,9,1,sacerdos,sacerdos antistes praesul episcopus presbyter episcopalis wilfridus leuita archiepiscopus
+sg_plain,50,pontifex,16,9,1,sacerdos,sacerdos antistes praesul episcopus metropolitanus archiepiscopus wilfridus episcopalis presbyter
+sg_plain,50,pontifex,17,9,2,sacerdos princeps,sacerdos antistes praesul presbyter episcopus archiepiscopus princeps wilfridus metropolitanus
+sg_plain,50,pontifex,18,9,1,sacerdos,sacerdos praesul episcopus antistes presbyter archiepiscopus archediaconus rex metropolitanus
+sg_plain,50,pontifex,19,9,1,sacerdos,sacerdos antistes episcopus presbyter praesul archiepiscopus rex praedecessor pontificalis
+sg_plain,50,pontifex,20,9,2,sacerdos princeps,sacerdos antistes praesul presbyter episcopus papa princeps archiepiscopus diaconus
+sg_plain,50,pontifex,21,9,1,sacerdos,sacerdos antistes praesul episcopus presbyter archiepiscopus papa wilfridus diaconus
+sg_plain,50,pontifex,22,9,1,sacerdos,sacerdos antistes praesul episcopus presbyter metropolitanus archiepiscopus papa diaconus
+sg_plain,50,pontifex,23,9,1,sacerdos,sacerdos antistes praesul episcopus archiepiscopus presbyter wilfridus papa apostolicus
+sg_plain,50,pontifex,24,9,1,sacerdos,sacerdos antistes praesul episcopus presbyter papa archediaconus archiepiscopus metropolitanus
+sg_plain,50,pontifex,25,9,1,sacerdos,sacerdos antistes praesul episcopus archiepiscopus presbyter archediaconus metropolitanus papa
+sg_plain,50,potestas,1,10,0,,dominatio potentia principatus dignitas arbitrium libertas potens omnipotentia dominor maiestas
+sg_plain,50,potestas,2,10,0,,dominatio potentia principatus dominor arbitrium libertas dignitas uoluntas dominium licentia
+sg_plain,50,potestas,3,10,0,,dominatio dignitas potentia principatus maiestas dominor potens satanas libertas licentia
+sg_plain,50,potestas,4,10,0,,dominatio potentia dignitas principatus libertas principaliter potens omnipotentia uoluntas confidentia
+sg_plain,50,potestas,5,10,0,,dominatio potentia dignitas principatus maiestas omnipotentia potens principaliter uoluntas tyrannicus
+sg_plain,50,potestas,6,10,0,,dominatio potentia principatus dignitas praedestino potens tyrannicus principaliter maiestas libertas
+sg_plain,50,potestas,7,10,0,,potentia dominatio dignitas principatus maiestas omnipotentia dicio potens dominor libertas
+sg_plain,50,potestas,8,10,0,,dominatio potentia dignitas principatus licentia arbitrium principaliter permissus confidentia libertas
+sg_plain,50,potestas,9,10,0,,dominatio potentia principatus dignitas maiestas dominor potens omnipotentia praedestino tyrannicus
+sg_plain,50,potestas,10,10,0,,dominatio potentia dignitas principatus maiestas uoluntas potens arbitrium principaliter dicio
+sg_plain,50,potestas,11,10,0,,dominatio principatus potentia dignitas dominor licentia uoluntas maiestas praescientia tyrannicus
+sg_plain,50,potestas,12,10,0,,potentia dominatio dignitas principatus maiestas principaliter dominor potens omnipotentia arbitrium
+sg_plain,50,potestas,13,10,0,,dominatio potentia principatus dignitas maiestas arbitrium omnipotentia dominor potens libertas
+sg_plain,50,potestas,14,10,0,,dominatio potentia dignitas principatus licentia maiestas dominor arbitrium libertas tyrannicus
+sg_plain,50,potestas,15,10,0,,potentia dominatio principatus arbitrium dignitas uoluntas potens omnipotentia dominor maiestas
+sg_plain,50,potestas,16,10,0,,dominatio potentia dignitas principatus maiestas potens licentia libertas principaliter dominor
+sg_plain,50,potestas,17,10,0,,dominatio principatus potentia dignitas dominor principaliter potens dicio satanas tyrannicus
+sg_plain,50,potestas,18,10,0,,dominatio potentia principatus dignitas arbitrium maiestas principaliter dominor uoluntas omnipotentia
+sg_plain,50,potestas,19,10,0,,dominatio potentia principatus dignitas potens dominor maiestas uoluntas omnipotentia licentia
+sg_plain,50,potestas,20,10,0,,dominatio potentia principatus dignitas uoluntas libertas maiestas dominor tyrannicus principaliter
+sg_plain,50,potestas,21,10,0,,potentia dominatio dignitas potens principatus maiestas principaliter licentia praescientia omnipotentia
+sg_plain,50,potestas,22,10,0,,dominatio potentia principatus dignitas maiestas omnipotentia praescientia arbitrium potens praedestino
+sg_plain,50,potestas,23,10,0,,dominatio potentia dignitas principatus potens maiestas dominor libertas uoluntas principaliter
+sg_plain,50,potestas,24,10,0,,dominatio potentia principatus dignitas arbitrium uoluntas potens maiestas praescientia dominor
+sg_plain,50,potestas,25,10,0,,dominatio potentia dignitas principatus licentia libertas potens maiestas uoluntas arbitrium
+cbow_pos,5,ciuitas,1,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN regio@NN prouincia@NN insula@NN hierosolyma@NE castellum@NN castrum@NN oppidum@NN territorium@NN uilla@NN
+cbow_pos,5,ciuitas,2,10,6,urbs insula oppidum castrum regio castellum,urbs@NN prouincia@NN insula@NN regio@NN castrum@NN oppidum@NN hierosolyma@NE castellum@NN parochia@NN dioecesis@NN
+cbow_pos,5,ciuitas,3,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN regio@NN insula@NN prouincia@NN oppidum@NN hierosolyma@NE dioecesis@NN castrum@NN castellum@NN uilla@NN
+cbow_pos,5,ciuitas,4,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN regio@NN insula@NN prouincia@NN hierosolyma@NE uilla@NN oppidum@NN dioecesis@NN castellum@NN castrum@NN
+cbow_pos,5,ciuitas,5,10,6,urbs insula uilla oppidum regio castellum,urbs@NN prouincia@NN insula@NN regio@NN territorium@NN hierosolyma@NE oppidum@NN uilla@NN castellum@NN parochia@NN
+cbow_pos,5,ciuitas,6,10,5,urbs insula oppidum regio castellum,urbs@NN prouincia@NN insula@NN regio@NN hierosolyma@NE oppidum@NN castellum@NN parochia@NN ecclesia@NN dioecesis@NN
+cbow_pos,5,ciuitas,7,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN prouincia@NN regio@NN hierosolyma@NE insula@NN castellum@NN oppidum@NN castrum@NN dioecesis@NN uilla@NN
+cbow_pos,5,ciuitas,8,10,6,urbs insula uilla oppidum castrum regio,urbs@NN regio@NN prouincia@NN parochia@NN insula@NN castrum@NN oppidum@NN uilla@NN hierosolyma@NE territorium@NN
+cbow_pos,5,ciuitas,9,10,6,urbs insula uilla castrum regio castellum,urbs@NN prouincia@NN castrum@NN regio@NN insula@NN hierosolyma@NE dioecesis@NN sicilia@NE uilla@NN castellum@NN
+cbow_pos,5,ciuitas,10,10,6,urbs insula uilla oppidum castrum regio,urbs@NN prouincia@NN regio@NN insula@NN dioecesis@NN castrum@NN parochia@NN uilla@NN domus@NN oppidum@NN
+cbow_pos,5,ciuitas,11,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN regio@NN insula@NN prouincia@NN hierosolyma@NE castrum@NN oppidum@NN uilla@NN castellum@NN parochia@NN
+cbow_pos,5,ciuitas,12,10,5,urbs insula uilla oppidum regio,urbs@NN insula@NN regio@NN oppidum@NN prouincia@NN hierosolyma@NE uilla@NN sicilia@NE parochia@NN dioecesis@NN
+cbow_pos,5,ciuitas,13,10,6,urbs insula uilla oppidum regio castellum,urbs@NN prouincia@NN insula@NN regio@NN hierosolyma@NE castellum@NN oppidum@NN dioecesis@NN sicilia@NE uilla@NN
+cbow_pos,5,ciuitas,14,10,6,urbs insula uilla oppidum regio castellum,urbs@NN prouincia@NN regio@NN insula@NN oppidum@NN castellum@NN hierosolyma@NE uilla@NN dioecesis@NN sicilia@NE
+cbow_pos,5,ciuitas,15,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN prouincia@NN regio@NN hierosolyma@NE insula@NN oppidum@NN uilla@NN domus@NN castrum@NN castellum@NN
+cbow_pos,5,ciuitas,16,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN prouincia@NN regio@NN insula@NN oppidum@NN hierosolyma@NE uilla@NN castellum@NN castrum@NN territorium@NN
+cbow_pos,5,ciuitas,17,10,6,urbs insula oppidum castrum regio castellum,urbs@NN prouincia@NN insula@NN regio@NN dioecesis@NN castrum@NN parochia@NN hierosolyma@NE castellum@NN oppidum@NN
+cbow_pos,5,ciuitas,18,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN insula@NN parochia@NN prouincia@NN regio@NN hierosolyma@NE castellum@NN oppidum@NN uilla@NN castrum@NN
+cbow_pos,5,ciuitas,19,10,6,urbs insula uilla oppidum regio castellum,urbs@NN prouincia@NN hierosolyma@NE regio@NN insula@NN oppidum@NN castellum@NN uilla@NN dioecesis@NN domus@NN
+cbow_pos,5,ciuitas,20,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN regio@NN castellum@NN prouincia@NN hierosolyma@NE insula@NN oppidum@NN castrum@NN uilla@NN parochia@NN
+cbow_pos,5,ciuitas,21,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN regio@NN prouincia@NN insula@NN oppidum@NN uilla@NN castellum@NN castrum@NN hierosolyma@NE sicilia@NE
+cbow_pos,5,ciuitas,22,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN prouincia@NN regio@NN insula@NN dioecesis@NN oppidum@NN castellum@NN castrum@NN uilla@NN sicilia@NE
+cbow_pos,5,ciuitas,23,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN regio@NN hierosolyma@NE castrum@NN insula@NN oppidum@NN prouincia@NN uilla@NN castellum@NN territorium@NN
+cbow_pos,5,ciuitas,24,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN prouincia@NN regio@NN insula@NN oppidum@NN castrum@NN castellum@NN hierosolyma@NE uilla@NN parochia@NN
+cbow_pos,5,ciuitas,25,10,6,urbs insula uilla oppidum castrum regio,urbs@NN prouincia@NN insula@NN regio@NN hierosolyma@NE oppidum@NN castrum@NN uilla@NN territorium@NN dioecesis@NN
+cbow_pos,5,pontifex,1,9,1,sacerdos,praesul@NN antistes@NN sacerdos@NN papa@NN archiepiscopus@NN episcopus@NN seuerinus@NP agathon@NP presbyter@NN
+cbow_pos,5,pontifex,2,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN archiepiscopus@NN meletius@NP agathon@NP stephanus@NP episcopus@NN ueneratio@NN
+cbow_pos,5,pontifex,3,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN archiepiscopus@NN stephanus@NP columba@NP dionysius@NP papa@NN episcopus@NN
+cbow_pos,5,pontifex,4,9,1,sacerdos,praesul@NN antistes@NN sacerdos@NN archiepiscopus@NN episcopus@NN papa@NN agathon@NP uicarius@NN stephanus@NP
+cbow_pos,5,pontifex,5,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN archiepiscopus@NN papa@NN episcopus@NN metropolitanus@ADJ stephanus@NP patronus@NN
+cbow_pos,5,pontifex,6,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN papa@NN archiepiscopus@NN episcopus@NN seuerinus@NP stephanus@NP meletius@NP
+cbow_pos,5,pontifex,7,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN episcopus@NN papa@NN archiepiscopus@NN patronus@NN seuerinus@NP dionysius@NP
+cbow_pos,5,pontifex,8,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN archiepiscopus@NN stephanus@NP episcopus@NN papa@NN agathon@NP seuerinus@NP
+cbow_pos,5,pontifex,9,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN episcopus@NN archiepiscopus@NN papa@NN stephanus@NP uicarius@NN seuerinus@NP
+cbow_pos,5,pontifex,10,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN archiepiscopus@NN papa@NN episcopus@NN seuerinus@NP agathon@NP ueneratio@NN
+cbow_pos,5,pontifex,11,9,1,sacerdos,praesul@NN antistes@NN sacerdos@NN agathon@NP papa@NN archiepiscopus@NN patronus@NN meletius@NP dionysius@NP
+cbow_pos,5,pontifex,12,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN episcopus@NN papa@NN archiepiscopus@NN uicarius@NN praedecessor@NN seuerinus@NP
+cbow_pos,5,pontifex,13,9,1,sacerdos,praesul@NN antistes@NN sacerdos@NN archiepiscopus@NN presbyter@NN episcopus@NN uicarius@NN diaconus@NN archediaconus@NN
+cbow_pos,5,pontifex,14,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN archiepiscopus@NN episcopus@NN agathon@NP patronus@NN archediaconus@NN papa@NN
+cbow_pos,5,pontifex,15,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN papa@NN archiepiscopus@NN agathon@NP episcopus@NN praedecessor@NN metropolitanus@ADJ
+cbow_pos,5,pontifex,16,9,1,sacerdos,praesul@NN antistes@NN sacerdos@NN papa@NN archiepiscopus@NN seuerinus@NP episcopus@NN stephanus@NP ueneratio@NN
+cbow_pos,5,pontifex,17,9,1,sacerdos,praesul@NN antistes@NN sacerdos@NN archiepiscopus@NN episcopus@NN papa@NN seuerinus@NP agathon@NP stephanus@NP
+cbow_pos,5,pontifex,18,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN papa@NN agathon@NP stephanus@NP dionysius@NP seuerinus@NP archiepiscopus@NN
+cbow_pos,5,pontifex,19,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN episcopus@NN stephanus@NP papa@NN archiepiscopus@NN presbyter@NN meletius@NP
+cbow_pos,5,pontifex,20,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN papa@NN episcopus@NN archiepiscopus@NN dionysius@NP agathon@NP ueneratio@NN
+cbow_pos,5,pontifex,21,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN episcopus@NN archiepiscopus@NN columba@NP praedecessor@NN archediaconus@NN patronus@NN
+cbow_pos,5,pontifex,22,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN archediaconus@NN episcopus@NN archiepiscopus@NN papa@NN dionysius@NP patronus@NN
+cbow_pos,5,pontifex,23,9,1,sacerdos,praesul@NN antistes@NN sacerdos@NN archiepiscopus@NN papa@NN episcopus@NN stephanus@NP presbyter@NN meletius@NP
+cbow_pos,5,pontifex,24,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN archiepiscopus@NN episcopus@NN dionysius@NP papa@NN stephanus@NP agathon@NP
+cbow_pos,5,pontifex,25,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN archiepiscopus@NN stephanus@NP papa@NN episcopus@NN dionysius@NP seuerinus@NP
+cbow_pos,5,potestas,1,10,0,,potentia@NN dominatio@NN dignitas@NN principatus@NN libertas@NN licentia@NN dominium@NN arbitrium@NN maiestas@NN dominor@V
+cbow_pos,5,potestas,2,10,0,,dominatio@NN potentia@NN dignitas@NN libertas@NN licentia@NN principatus@NN arbitrium@NN creatura@NN prouidentia@NN dominatus@NN
+cbow_pos,5,potestas,3,10,0,,potentia@NN dominatio@NN dignitas@NN principatus@NN libertas@NN arbitrium@NN dominor@V creatura@NN licentia@NN maiestas@NN
+cbow_pos,5,potestas,4,10,0,,potentia@NN dominatio@NN dignitas@NN libertas@NN arbitrium@NN principatus@NN licentia@NN creatura@NN dominor@V iurisdictio@NN
+cbow_pos,5,potestas,5,10,0,,dominatio@NN potentia@NN libertas@NN dignitas@NN dominor@V dominatus@NN arbitrium@NN principatus@NN licentia@NN creatura@NN
+cbow_pos,5,potestas,6,10,0,,potentia@NN dominatio@NN dignitas@NN licentia@NN dominatus@NN principatus@NN libertas@NN arbitrium@NN maiestas@NN dominor@V
+cbow_pos,5,potestas,7,10,0,,dominatio@NN potentia@NN dignitas@NN libertas@NN principatus@NN licentia@NN dominatus@NN dominor@V creatura@NN condicio@NN
+cbow_pos,5,potestas,8,10,0,,potentia@NN dominatio@NN dignitas@NN principatus@NN libertas@NN dominatus@NN licentia@NN creatura@NN arbitrium@NN dominor@V
+cbow_pos,5,potestas,9,10,0,,potentia@NN dominatio@NN dignitas@NN libertas@NN licentia@NN principatus@NN dominor@V creatura@NN dominatus@NN arbitrium@NN
+cbow_pos,5,potestas,10,10,0,,potentia@NN dominatio@NN dignitas@NN dominor@V principatus@NN licentia@NN arbitrium@NN libertas@NN maiestas@NN creatura@NN
+cbow_pos,5,potestas,11,10,0,,potentia@NN dignitas@NN dominatio@NN dominatus@NN licentia@NN principatus@NN dominor@V creatura@NN libertas@NN arbitrium@NN
+cbow_pos,5,potestas,12,10,0,,dominatio@NN potentia@NN dignitas@NN principatus@NN libertas@NN licentia@NN creatura@NN dominatus@NN arbitrium@NN maiestas@NN
+cbow_pos,5,potestas,13,10,0,,potentia@NN dignitas@NN dominatio@NN libertas@NN arbitrium@NN licentia@NN principatus@NN dominor@V creatura@NN prouidentia@NN
+cbow_pos,5,potestas,14,10,0,,potentia@NN dominatio@NN dignitas@NN dominatus@NN arbitrium@NN licentia@NN principatus@NN maiestas@NN dominor@V prouidentia@NN
+cbow_pos,5,potestas,15,10,0,,potentia@NN dominatio@NN dignitas@NN principatus@NN licentia@NN creatura@NN dominatus@NN arbitrium@NN dominor@V libertas@NN
+cbow_pos,5,potestas,16,10,0,,potentia@NN dominatio@NN dignitas@NN principatus@NN dominor@V dominatus@NN licentia@NN creatura@NN libertas@NN maiestas@NN
+cbow_pos,5,potestas,17,10,0,,potentia@NN dominatio@NN dignitas@NN principatus@NN licentia@NN libertas@NN arbitrium@NN maiestas@NN creatura@NN dominor@V
+cbow_pos,5,potestas,18,10,0,,potentia@NN dominatio@NN dignitas@NN libertas@NN dominor@V arbitrium@NN principatus@NN licentia@NN dominatus@NN maiestas@NN
+cbow_pos,5,potestas,19,10,0,,potentia@NN dominatio@NN dignitas@NN licentia@NN arbitrium@NN creatura@NN principatus@NN libertas@NN maiestas@NN potens@NN
+cbow_pos,5,potestas,20,10,0,,potentia@NN dominatio@NN dignitas@NN arbitrium@NN uoluntas@NN creatura@NN principatus@NN maiestas@NN dominatus@NN licentia@NN
+cbow_pos,5,potestas,21,10,0,,potentia@NN dignitas@NN dominatio@NN arbitrium@NN principatus@NN creatura@NN dominatus@NN libertas@NN licentia@NN dominor@V
+cbow_pos,5,potestas,22,10,0,,potentia@NN dominatio@NN dignitas@NN dominatus@NN principatus@NN licentia@NN arbitrium@NN libertas@NN dominor@V creatura@NN
+cbow_pos,5,potestas,23,10,0,,potentia@NN dominatio@NN dignitas@NN licentia@NN dominor@V principatus@NN arbitrium@NN libertas@NN dominatus@NN maiestas@NN
+cbow_pos,5,potestas,24,10,0,,potentia@NN dignitas@NN dominatio@NN libertas@NN principatus@NN arbitrium@NN licentia@NN maiestas@NN dominor@V creatura@NN
+cbow_pos,5,potestas,25,10,0,,potentia@NN dominatio@NN dignitas@NN principatus@NN libertas@NN dominor@V licentia@NN arbitrium@NN maiestas@NN potens@ADJ
+cbow_pos,50,ciuitas,1,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN regio@NN prouincia@NN insula@NN hierosolyma@NE castellum@NN castrum@NN oppidum@NN territorium@NN uilla@NN
+cbow_pos,50,ciuitas,2,10,6,urbs insula oppidum castrum regio castellum,urbs@NN prouincia@NN insula@NN regio@NN castrum@NN oppidum@NN hierosolyma@NE castellum@NN parochia@NN dioecesis@NN
+cbow_pos,50,ciuitas,3,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN regio@NN insula@NN prouincia@NN oppidum@NN hierosolyma@NE dioecesis@NN castrum@NN castellum@NN uilla@NN
+cbow_pos,50,ciuitas,4,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN regio@NN insula@NN prouincia@NN hierosolyma@NE uilla@NN oppidum@NN dioecesis@NN castellum@NN castrum@NN
+cbow_pos,50,ciuitas,5,10,6,urbs insula uilla oppidum regio castellum,urbs@NN prouincia@NN insula@NN regio@NN territorium@NN hierosolyma@NE oppidum@NN uilla@NN castellum@NN parochia@NN
+cbow_pos,50,ciuitas,6,10,5,urbs insula oppidum regio castellum,urbs@NN prouincia@NN insula@NN regio@NN hierosolyma@NE oppidum@NN castellum@NN parochia@NN ecclesia@NN dioecesis@NN
+cbow_pos,50,ciuitas,7,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN prouincia@NN regio@NN hierosolyma@NE insula@NN castellum@NN oppidum@NN castrum@NN dioecesis@NN uilla@NN
+cbow_pos,50,ciuitas,8,10,6,urbs insula uilla oppidum castrum regio,urbs@NN regio@NN prouincia@NN parochia@NN insula@NN castrum@NN oppidum@NN uilla@NN hierosolyma@NE territorium@NN
+cbow_pos,50,ciuitas,9,10,6,urbs insula uilla castrum regio castellum,urbs@NN prouincia@NN castrum@NN regio@NN insula@NN hierosolyma@NE dioecesis@NN sicilia@NE uilla@NN castellum@NN
+cbow_pos,50,ciuitas,10,10,6,urbs insula uilla oppidum castrum regio,urbs@NN prouincia@NN regio@NN insula@NN dioecesis@NN castrum@NN parochia@NN uilla@NN domus@NN oppidum@NN
+cbow_pos,50,ciuitas,11,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN regio@NN insula@NN prouincia@NN hierosolyma@NE castrum@NN oppidum@NN uilla@NN castellum@NN parochia@NN
+cbow_pos,50,ciuitas,12,10,5,urbs insula uilla oppidum regio,urbs@NN insula@NN regio@NN oppidum@NN prouincia@NN hierosolyma@NE uilla@NN sicilia@NE parochia@NN dioecesis@NN
+cbow_pos,50,ciuitas,13,10,6,urbs insula uilla oppidum regio castellum,urbs@NN prouincia@NN insula@NN regio@NN hierosolyma@NE castellum@NN oppidum@NN dioecesis@NN sicilia@NE uilla@NN
+cbow_pos,50,ciuitas,14,10,6,urbs insula uilla oppidum regio castellum,urbs@NN prouincia@NN regio@NN insula@NN oppidum@NN castellum@NN hierosolyma@NE uilla@NN dioecesis@NN sicilia@NE
+cbow_pos,50,ciuitas,15,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN prouincia@NN regio@NN hierosolyma@NE insula@NN oppidum@NN uilla@NN domus@NN castrum@NN castellum@NN
+cbow_pos,50,ciuitas,16,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN prouincia@NN regio@NN insula@NN oppidum@NN hierosolyma@NE uilla@NN castellum@NN castrum@NN territorium@NN
+cbow_pos,50,ciuitas,17,10,6,urbs insula oppidum castrum regio castellum,urbs@NN prouincia@NN insula@NN regio@NN dioecesis@NN castrum@NN parochia@NN hierosolyma@NE castellum@NN oppidum@NN
+cbow_pos,50,ciuitas,18,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN insula@NN parochia@NN prouincia@NN regio@NN hierosolyma@NE castellum@NN oppidum@NN uilla@NN castrum@NN
+cbow_pos,50,ciuitas,19,10,6,urbs insula uilla oppidum regio castellum,urbs@NN prouincia@NN hierosolyma@NE regio@NN insula@NN oppidum@NN castellum@NN uilla@NN dioecesis@NN domus@NN
+cbow_pos,50,ciuitas,20,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN regio@NN castellum@NN prouincia@NN hierosolyma@NE insula@NN oppidum@NN castrum@NN uilla@NN parochia@NN
+cbow_pos,50,ciuitas,21,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN regio@NN prouincia@NN insula@NN oppidum@NN uilla@NN castellum@NN castrum@NN hierosolyma@NE sicilia@NE
+cbow_pos,50,ciuitas,22,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN prouincia@NN regio@NN insula@NN dioecesis@NN oppidum@NN castellum@NN castrum@NN uilla@NN sicilia@NE
+cbow_pos,50,ciuitas,23,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN regio@NN hierosolyma@NE castrum@NN insula@NN oppidum@NN prouincia@NN uilla@NN castellum@NN territorium@NN
+cbow_pos,50,ciuitas,24,10,7,urbs insula uilla oppidum castrum regio castellum,urbs@NN prouincia@NN regio@NN insula@NN oppidum@NN castrum@NN castellum@NN hierosolyma@NE uilla@NN parochia@NN
+cbow_pos,50,ciuitas,25,10,6,urbs insula uilla oppidum castrum regio,urbs@NN prouincia@NN insula@NN regio@NN hierosolyma@NE oppidum@NN castrum@NN uilla@NN territorium@NN dioecesis@NN
+cbow_pos,50,pontifex,1,9,1,sacerdos,praesul@NN antistes@NN sacerdos@NN papa@NN archiepiscopus@NN episcopus@NN seuerinus@NP presbyter@NN ueneratio@NN
+cbow_pos,50,pontifex,2,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN archiepiscopus@NN stephanus@NP episcopus@NN ueneratio@NN papa@NN patronus@NN
+cbow_pos,50,pontifex,3,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN archiepiscopus@NN stephanus@NP columba@NP dionysius@NP papa@NN episcopus@NN
+cbow_pos,50,pontifex,4,9,1,sacerdos,praesul@NN antistes@NN sacerdos@NN archiepiscopus@NN episcopus@NN papa@NN uicarius@NN stephanus@NP archediaconus@NN
+cbow_pos,50,pontifex,5,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN archiepiscopus@NN papa@NN episcopus@NN stephanus@NP patronus@NN germanus@NP
+cbow_pos,50,pontifex,6,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN papa@NN archiepiscopus@NN episcopus@NN seuerinus@NP stephanus@NP archediaconus@NN
+cbow_pos,50,pontifex,7,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN episcopus@NN papa@NN archiepiscopus@NN patronus@NN seuerinus@NP dionysius@NP
+cbow_pos,50,pontifex,8,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN archiepiscopus@NN stephanus@NP episcopus@NN papa@NN seuerinus@NP patronus@NN
+cbow_pos,50,pontifex,9,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN episcopus@NN archiepiscopus@NN papa@NN stephanus@NP uicarius@NN seuerinus@NP
+cbow_pos,50,pontifex,10,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN archiepiscopus@NN papa@NN episcopus@NN seuerinus@NP ueneratio@NN patronus@NN
+cbow_pos,50,pontifex,11,9,1,sacerdos,praesul@NN antistes@NN sacerdos@NN papa@NN archiepiscopus@NN patronus@NN dionysius@NP episcopus@NN stephanus@NP
+cbow_pos,50,pontifex,12,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN episcopus@NN papa@NN archiepiscopus@NN uicarius@NN praedecessor@NN seuerinus@NP
+cbow_pos,50,pontifex,13,9,1,sacerdos,praesul@NN antistes@NN sacerdos@NN archiepiscopus@NN presbyter@NN episcopus@NN uicarius@NN diaconus@NN archediaconus@NN
+cbow_pos,50,pontifex,14,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN archiepiscopus@NN episcopus@NN patronus@NN archediaconus@NN papa@NN ueneratio@NN
+cbow_pos,50,pontifex,15,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN papa@NN archiepiscopus@NN episcopus@NN praedecessor@NN ueneratio@NN stephanus@NP
+cbow_pos,50,pontifex,16,9,1,sacerdos,praesul@NN antistes@NN sacerdos@NN papa@NN archiepiscopus@NN seuerinus@NP episcopus@NN stephanus@NP ueneratio@NN
+cbow_pos,50,pontifex,17,9,1,sacerdos,praesul@NN antistes@NN sacerdos@NN archiepiscopus@NN episcopus@NN papa@NN seuerinus@NP stephanus@NP praedecessor@NN
+cbow_pos,50,pontifex,18,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN papa@NN stephanus@NP dionysius@NP seuerinus@NP archiepiscopus@NN laurentius@NP
+cbow_pos,50,pontifex,19,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN episcopus@NN stephanus@NP papa@NN archiepiscopus@NN presbyter@NN patronus@NN
+cbow_pos,50,pontifex,20,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN papa@NN episcopus@NN archiepiscopus@NN dionysius@NP ueneratio@NN columba@NP
+cbow_pos,50,pontifex,21,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN episcopus@NN archiepiscopus@NN columba@NP praedecessor@NN archediaconus@NN patronus@NN
+cbow_pos,50,pontifex,22,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN archediaconus@NN episcopus@NN archiepiscopus@NN papa@NN dionysius@NP patronus@NN
+cbow_pos,50,pontifex,23,9,1,sacerdos,praesul@NN antistes@NN sacerdos@NN archiepiscopus@NN papa@NN episcopus@NN stephanus@NP presbyter@NN seuerinus@NP
+cbow_pos,50,pontifex,24,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN archiepiscopus@NN episcopus@NN dionysius@NP papa@NN stephanus@NP caesarius@NP
+cbow_pos,50,pontifex,25,9,1,sacerdos,antistes@NN praesul@NN sacerdos@NN archiepiscopus@NN stephanus@NP papa@NN episcopus@NN dionysius@NP seuerinus@NP
+cbow_pos,50,potestas,1,10,0,,potentia@NN dominatio@NN dignitas@NN principatus@NN libertas@NN licentia@NN dominium@NN arbitrium@NN maiestas@NN dominor@V
+cbow_pos,50,potestas,2,10,0,,dominatio@NN potentia@NN dignitas@NN libertas@NN licentia@NN principatus@NN arbitrium@NN creatura@NN prouidentia@NN maiestas@NN
+cbow_pos,50,potestas,3,10,0,,potentia@NN dominatio@NN dignitas@NN principatus@NN libertas@NN arbitrium@NN dominor@V creatura@NN licentia@NN maiestas@NN
+cbow_pos,50,potestas,4,10,0,,potentia@NN dominatio@NN dignitas@NN libertas@NN arbitrium@NN principatus@NN licentia@NN creatura@NN dominor@V maiestas@NN
+cbow_pos,50,potestas,5,10,0,,dominatio@NN potentia@NN libertas@NN dignitas@NN dominor@V arbitrium@NN principatus@NN licentia@NN creatura@NN dominium@NN
+cbow_pos,50,potestas,6,10,0,,potentia@NN dominatio@NN dignitas@NN licentia@NN principatus@NN libertas@NN arbitrium@NN maiestas@NN dominor@V creatura@NN
+cbow_pos,50,potestas,7,10,0,,dominatio@NN potentia@NN dignitas@NN libertas@NN principatus@NN licentia@NN dominor@V creatura@NN condicio@NN maiestas@NN
+cbow_pos,50,potestas,8,10,0,,potentia@NN dominatio@NN dignitas@NN principatus@NN libertas@NN licentia@NN creatura@NN arbitrium@NN dominor@V uoluntas@NN
+cbow_pos,50,potestas,9,10,0,,potentia@NN dominatio@NN dignitas@NN libertas@NN licentia@NN principatus@NN dominor@V creatura@NN arbitrium@NN maiestas@NN
+cbow_pos,50,potestas,10,10,0,,potentia@NN dominatio@NN dignitas@NN dominor@V principatus@NN licentia@NN arbitrium@NN libertas@NN maiestas@NN creatura@NN
+cbow_pos,50,potestas,11,10,0,,potentia@NN dignitas@NN dominatio@NN licentia@NN principatus@NN dominor@V creatura@NN libertas@NN arbitrium@NN uoluntas@NN
+cbow_pos,50,potestas,12,10,0,,dominatio@NN potentia@NN dignitas@NN principatus@NN libertas@NN licentia@NN creatura@NN arbitrium@NN maiestas@NN dominor@V
+cbow_pos,50,potestas,13,10,0,,potentia@NN dignitas@NN dominatio@NN libertas@NN arbitrium@NN licentia@NN principatus@NN dominor@V creatura@NN prouidentia@NN
+cbow_pos,50,potestas,14,10,0,,potentia@NN dominatio@NN dignitas@NN arbitrium@NN licentia@NN principatus@NN maiestas@NN dominor@V prouidentia@NN creatura@NN
+cbow_pos,50,potestas,15,10,0,,potentia@NN dominatio@NN dignitas@NN principatus@NN licentia@NN creatura@NN arbitrium@NN dominor@V libertas@NN potens@ADJ
+cbow_pos,50,potestas,16,10,0,,potentia@NN dominatio@NN dignitas@NN principatus@NN dominor@V licentia@NN creatura@NN libertas@NN maiestas@NN arbitrium@NN
+cbow_pos,50,potestas,17,10,0,,potentia@NN dominatio@NN dignitas@NN principatus@NN licentia@NN libertas@NN arbitrium@NN maiestas@NN creatura@NN dominor@V
+cbow_pos,50,potestas,18,10,0,,potentia@NN dominatio@NN dignitas@NN libertas@NN dominor@V arbitrium@NN principatus@NN licentia@NN maiestas@NN creatura@NN
+cbow_pos,50,potestas,19,10,0,,potentia@NN dominatio@NN dignitas@NN licentia@NN arbitrium@NN creatura@NN principatus@NN libertas@NN maiestas@NN potens@NN
+cbow_pos,50,potestas,20,10,0,,potentia@NN dominatio@NN dignitas@NN arbitrium@NN uoluntas@NN creatura@NN principatus@NN maiestas@NN licentia@NN dominor@V
+cbow_pos,50,potestas,21,10,0,,potentia@NN dignitas@NN dominatio@NN arbitrium@NN principatus@NN creatura@NN libertas@NN licentia@NN dominor@V maiestas@NN
+cbow_pos,50,potestas,22,10,0,,potentia@NN dominatio@NN dignitas@NN principatus@NN licentia@NN arbitrium@NN libertas@NN dominor@V creatura@NN maiestas@NN
+cbow_pos,50,potestas,23,10,0,,potentia@NN dominatio@NN dignitas@NN licentia@NN dominor@V principatus@NN arbitrium@NN libertas@NN maiestas@NN prouidentia@NN
+cbow_pos,50,potestas,24,10,0,,potentia@NN dignitas@NN dominatio@NN libertas@NN principatus@NN arbitrium@NN licentia@NN maiestas@NN dominor@V creatura@NN
+cbow_pos,50,potestas,25,10,0,,potentia@NN dominatio@NN dignitas@NN principatus@NN libertas@NN dominor@V licentia@NN arbitrium@NN maiestas@NN potens@ADJ
+sg_pos,5,ciuitas,1,10,2,urbs regio,urbs@NN prouincia@NN metropolis@NN hierosolyma@NE cyrene@NP dioecesis@NN pentapolis@NE regio@NN ciuitatula@NN sebastia@NP
+sg_pos,5,ciuitas,2,10,2,urbs regio,urbs@NN prouincia@NN hierosolyma@NE palaestina@NE cyrene@NP pentapolis@NE sebastia@NP regio@NN phrygia@NP neapolis@NE
+sg_pos,5,ciuitas,3,10,2,urbs oppidum,urbs@NN prouincia@NN cyrene@NP metropolis@NN pentapolis@NE hierosolyma@NE sebastia@NP beneuentanus@ADJ palaestina@NE oppidum@NN
+sg_pos,5,ciuitas,4,10,3,urbs oppidum castellum,urbs@NN prouincia@NN ciuitatula@NN hierosolyma@NE edessa@NE oppidum@NN castellum@NN dioecesis@NN constantinopoleus@ADJ palaestina@NE
+sg_pos,5,ciuitas,5,10,1,urbs,urbs@NN prouincia@NN metropolis@NN cyrene@NP neapolitana@NE ecclesia@NN edessa@NE dioecesis@NN sebastia@NP ciuitatula@NN
+sg_pos,5,ciuitas,6,10,2,urbs regio,urbs@NN prouincia@NN metropolis@NN hierosolyma@NE regio@NN pentapolis@NE palaestina@NE dioecesis@NN sebastia@NP cyrene@NP
+sg_pos,5,ciuitas,7,10,3,urbs oppidum regio,urbs@NN prouincia@NN hierosolyma@NE regio@NN metropolis@NN sebastia@NP ecclesia@NN dioecesis@NN palaestina@NE oppidum@NN
+sg_pos,5,ciuitas,8,10,2,urbs regio,urbs@NN prouincia@NN regio@NN metropolis@NN sebastia@NP hierosolyma@NE palaestina@NE ciuitatula@NN dioecesis@NN apamia@NE
+sg_pos,5,ciuitas,9,10,2,urbs regio,urbs@NN prouincia@NN metropolis@NN regio@NN dioecesis@NN pentapolis@NE sebastia@NP ciuitatula@NN suburbanum@NN palaestina@NE
+sg_pos,5,ciuitas,10,10,2,urbs regio,urbs@NN prouincia@NN palaestina@NE hierosolyma@NE regio@NN ecclesia@NN pentapolis@NE ciuitatula@NN sebastia@NP cyrene@NP
+sg_pos,5,ciuitas,11,10,2,urbs oppidum,urbs@NN prouincia@NN cyrene@NP hierosolyma@NE dioecesis@NN phrygia@NP metropolis@NN oppidum@NN palaestina@NE beneuentanus@ADJ
+sg_pos,5,ciuitas,12,10,2,urbs regio,urbs@NN prouincia@NN hierosolyma@NE dioecesis@NN regio@NN metropolis@NN ecclesia@NN neapolis@NE cyrene@NP carnotina@NE
+sg_pos,5,ciuitas,13,10,2,urbs castellum,urbs@NN hierosolyma@NE metropolis@NN prouincia@NN castellum@NN cyrene@NP ciuitatula@NN pentapolis@NE ecclesia@NN sebastia@NP
+sg_pos,5,ciuitas,14,10,3,urbs regio castellum,urbs@NN prouincia@NN metropolis@NN cyrene@NP sebastia@NP dioecesis@NN castellum@NN ciuitatula@NN regio@NN phrygia@NP
+sg_pos,5,ciuitas,15,10,2,urbs regio,urbs@NN prouincia@NN hierosolyma@NE metropolis@NN palaestina@NE regio@NN cyrene@NP ciuitatula@NN pentapolis@NE carnotina@NE
+sg_pos,5,ciuitas,16,10,2,urbs regio,urbs@NN prouincia@NN metropolis@NN regio@NN cyrene@NP sebastia@NP toronicus@ADJ carnotina@NE pentapolis@NE ciuitatula@NN
+sg_pos,5,ciuitas,17,10,3,urbs regio castellum,urbs@NN prouincia@NN hierosolyma@NE regio@NN metropolis@NN pentapolis@NE cyrene@NP dioecesis@NN castellum@NN carnotina@NE
+sg_pos,5,ciuitas,18,10,2,urbs regio,urbs@NN prouincia@NN cyrene@NP metropolis@NN hierosolyma@NE ecclesia@NN regio@NN pentapolis@NE ciuitatula@NN constantinopoleus@ADJ
+sg_pos,5,ciuitas,19,10,1,urbs,urbs@NN prouincia@NN hierosolyma@NE metropolis@NN ciuitatula@NN pentapolis@NE cyrene@NP dioecesis@NN sebastia@NP ecclesia@NN
+sg_pos,5,ciuitas,20,10,3,urbs regio castellum,urbs@NN prouincia@NN hierosolyma@NE cyrene@NP metropolis@NN pentapolis@NE sebastia@NP regio@NN ecclesia@NN castellum@NN
+sg_pos,5,ciuitas,21,10,2,urbs regio,urbs@NN prouincia@NN metropolis@NN hierosolyma@NE constantinopoleus@ADJ pentapolis@NE tyros@NE carnotina@NE regio@NN cyrene@NP
+sg_pos,5,ciuitas,22,10,2,urbs regio,urbs@NN prouincia@NN palaestina@NE sebastia@NP regio@NN metropolis@NN dioecesis@NN hierosolyma@NE cyrene@NP capharnum@NE
+sg_pos,5,ciuitas,23,10,1,urbs,urbs@NN prouincia@NN metropolis@NN cyrene@NP hierosolyma@NE suburbanum@NN pentapolis@NE sebastia@NP ecclesia@NN dioecesis@NN
+sg_pos,5,ciuitas,24,10,2,urbs regio,urbs@NN prouincia@NN metropolis@NN hierosolyma@NE sebastia@NP regio@NN cyrene@NP palaestina@NE dioecesis@NN pentapolis@NE
+sg_pos,5,ciuitas,25,10,3,urbs oppidum regio,urbs@NN prouincia@NN hierosolyma@NE oppidum@NN pentapolis@NE regio@NN sebastia@NP metropolis@NN ecclesia@NN ciuitatula@NN
+sg_pos,5,pontifex,1,9,1,sacerdos,sacerdos@NN antistes@NN antista@NN praesul@NN uedastus@NP arnulfus@NP agathon@NP episcopus@NN onias@NP
+sg_pos,5,pontifex,2,9,1,sacerdos,sacerdos@NN antistes@NN praesul@NN arnulfus@NP ursinus@NP episcopus@NN uedastus@NP antisto@V treuirensis@ADJ
+sg_pos,5,pontifex,3,9,1,sacerdos,sacerdos@NN antistes@NN episcopus@NN praesul@NN presbyter@NN uedastus@NP antista@NN wilfridus@NP ursinus@NP
+sg_pos,5,pontifex,4,9,1,sacerdos,sacerdos@NN praesul@NN antistes@NN arnulfus@NP agathon@NP onias@NP episcopus@NN presbyter@NN turoni@NP
+sg_pos,5,pontifex,5,9,1,sacerdos,sacerdos@NN uedastus@NP antistes@NN praesul@NN eboracus@ADJ mamertus@NP presbyter@NN antista@NN arnulfus@NP
+sg_pos,5,pontifex,6,9,2,sacerdos princeps,sacerdos@NN uedastus@NP praesul@NN antistes@NN eboracus@ADJ presbyter@NN antista@NN onias@NP princeps@NN
+sg_pos,5,pontifex,7,9,2,sacerdos princeps,sacerdos@NN antistes@NN praesul@NN uedastus@NP episcopus@NN eboracus@ADJ onias@NP princeps@NN simphorianus@NP
+sg_pos,5,pontifex,8,9,1,sacerdos,sacerdos@NN antistes@NN presbyter@NN uedastus@NP praesul@NN episcopus@NN eboracus@ADJ ursinus@NP antista@NN
+sg_pos,5,pontifex,9,9,1,sacerdos,sacerdos@NN praesul@NN antistes@NN presbyter@NN uedastus@NP episcopus@NN agathon@NP protomartyr@NN papa@NN
+sg_pos,5,pontifex,10,9,1,sacerdos,sacerdos@NN uedastus@NP antistes@NN praesul@NN episcopus@NN arnulfus@NP eboracus@ADJ presbyter@NN uincentius@NP
+sg_pos,5,pontifex,11,9,1,sacerdos,sacerdos@NN praesul@NN antistes@NN uedastus@NP episcopus@NN arnulfus@NP presbyter@NN antisto@V eboracus@ADJ
+sg_pos,5,pontifex,12,9,1,sacerdos,sacerdos@NN antistes@NN praesul@NN episcopus@NN eboracus@ADJ ursinus@NP treuirensis@ADJ presbyter@NN antista@NN
+sg_pos,5,pontifex,13,9,1,sacerdos,sacerdos@NN praesul@NN antistes@NN episcopus@NN agathon@NP eboracus@ADJ antista@NN ursinus@NP mettensis@ADJ
+sg_pos,5,pontifex,14,9,1,sacerdos,sacerdos@NN antistes@NN ursinus@NP praesul@NN uedastus@NP presbyter@NN arnulfus@NP agathon@NP diaconus@NN
+sg_pos,5,pontifex,15,9,1,sacerdos,sacerdos@NN antistes@NN praesul@NN presbyter@NN episcopus@NN uedastus@NP uincentius@NP arnulfus@NP eboracus@ADJ
+sg_pos,5,pontifex,16,9,1,sacerdos,sacerdos@NN antistes@NN praesul@NN uedastus@NP eboracus@ADJ treuirensis@ADJ episcopus@NN syluester@NP agathon@NP
+sg_pos,5,pontifex,17,9,1,sacerdos,sacerdos@NN antistes@NN praesul@NN episcopus@NN eboracus@ADJ antista@NN uedastus@NP arnulfus@NP onias@NP
+sg_pos,5,pontifex,18,9,1,sacerdos,sacerdos@NN antistes@NN praesul@NN episcopus@NN eboracus@ADJ antista@NN uedastus@NP ursinus@NP simphorianus@NP
+sg_pos,5,pontifex,19,9,1,sacerdos,sacerdos@NN antistes@NN praesul@NN episcopus@NN antista@NN nicetus@NP arnulfus@NP uedastus@NP onias@NP
+sg_pos,5,pontifex,20,9,1,sacerdos,sacerdos@NN praesul@NN antistes@NN presbyter@NN episcopus@NN treuirensis@ADJ eboracus@ADJ uedastus@NP onias@NP
+sg_pos,5,pontifex,21,9,1,sacerdos,sacerdos@NN praesul@NN antistes@NN antista@NN uedastus@NP episcopus@NN onias@NP ursinus@NP treuirensis@ADJ
+sg_pos,5,pontifex,22,9,1,sacerdos,sacerdos@NN antistes@NN uedastus@NP praesul@NN arnulfus@NP scupilio@NP nicetius@NP ursinus@NP agathon@NP
+sg_pos,5,pontifex,23,9,1,sacerdos,sacerdos@NN antistes@NN praesul@NN episcopus@NN agathon@NP papa@NN presbyter@NN uedastus@NP eboracus@ADJ
+sg_pos,5,pontifex,24,9,1,sacerdos,sacerdos@NN praesul@NN agathon@NP uedastus@NP ursinus@NP presbyter@NN eboracus@ADJ antistes@NN episcopus@NN
+sg_pos,5,pontifex,25,9,1,sacerdos,sacerdos@NN antistes@NN episcopus@NN praesul@NN presbyter@NN uedastus@NP archiepiscopus@NN antista@NN ursinus@NP
+sg_pos,5,potestas,1,10,0,,dominatio@NN potentia@NN pontificium@NN satanas@NE dignitas@NN supernas@NN animalis@NN actu@ADV principor@V principatus@NN
+sg_pos,5,potestas,2,10,0,,dominatio@NN potentia@NN pontificium@NN principatus@NN dignitas@NN terrigenus@ADJ iurisdictio@NN dispectus@NN coaeternitas@NN libertas@NN
+sg_pos,5,potestas,3,10,0,,dominatio@NN pontificium@NN potentia@NN dominatus@NN principor@V principatus@NN dignitas@NN iurisdictio@NN actu@ADV animalis@NN
+sg_pos,5,potestas,4,10,0,,dominatio@NN potentia@NN pontificium@NN dignitas@NN actu@ADV dominatus@NN libertas@NN coaeternitas@NN arbitrium@NN iudiciarius@ADJ
+sg_pos,5,potestas,5,10,0,,dominatio@NN potentia@NN dignitas@NN actu@ADV principor@V pontificium@NN dominatus@NN imperturbabilis@ADJ principatus@NN iurisdictio@NN
+sg_pos,5,potestas,6,10,0,,dominatio@NN principor@V potentia@NN dignitas@NN pontificium@NN dominatus@NN arbitrium@NN iudiciarius@ADJ libertas@NN permissio@NN
+sg_pos,5,potestas,7,10,0,,dominatio@NN potentia@NN principor@V dominatus@NN dignitas@NN pontificium@NN principatus@NN actu@ADV animalis@NN coaeternitas@NN
+sg_pos,5,potestas,8,10,0,,potentia@NN dominatio@NN pontificium@NN dignitas@NN dominatus@NN principatus@NN iurisdictio@NN coaeternitas@NN animalis@NN principor@V
+sg_pos,5,potestas,9,10,0,,dominatio@NN principor@V potentia@NN dominatus@NN pontificium@NN dignitas@NN iurisdictio@NN iudiciarius@ADJ supernas@NN actu@ADV
+sg_pos,5,potestas,10,10,0,,dominatio@NN pontificium@NN dignitas@NN potentia@NN principatus@NN iurisdictio@NN coaeternitas@NN actu@ADV dominatus@NN imperturbabilis@ADJ
+sg_pos,5,potestas,11,10,0,,dominatio@NN potentia@NN pontificium@NN principor@V dignitas@NN dominatus@NN coaeternitas@NN terrigenus@ADJ permissio@NN principatus@NN
+sg_pos,5,potestas,12,10,0,,potentia@NN dominatio@NN pontificium@NN dignitas@NN principatus@NN terrigenus@ADJ principor@V dispensatorius@ADJ dominatus@NN uoluntas@NN
+sg_pos,5,potestas,13,10,0,,pontificium@NN dominatio@NN potentia@NN principor@V principatus@NN iurisdictio@NN iudiciarius@ADJ dignitas@NN coaeternitas@NN tribunicius@ADJ
+sg_pos,5,potestas,14,10,0,,dominatio@NN pontificium@NN potentia@NN principor@V dignitas@NN dominatus@NN iurisdictio@NN potens@ADJ principatus@NN actu@ADV
+sg_pos,5,potestas,15,10,0,,dominatio@NN pontificium@NN potentia@NN dominatus@NN iudiciarius@ADJ principor@V dignitas@NN principatus@NN terrigenus@ADJ iurisdictio@NN
+sg_pos,5,potestas,16,10,0,,potentia@NN dominatio@NN pontificium@NN dignitas@NN principor@V dominatus@NN coaeternitas@NN dispensatorius@ADJ iudiciarius@ADJ permissio@NN
+sg_pos,5,potestas,17,10,0,,dominatio@NN pontificium@NN potentia@NN dignitas@NN principor@V iudiciarius@ADJ dispensatorius@ADJ dominatus@NN tribunicius@ADJ principatus@NN
+sg_pos,5,potestas,18,10,0,,dominatio@NN potentia@NN dignitas@NN pontificium@NN iudiciarius@ADJ principatus@NN coaeternitas@NN dominatus@NN iurisdictio@NN actu@ADV
+sg_pos,5,potestas,19,10,0,,dominatio@NN pontificium@NN dignitas@NN potentia@NN dominatus@NN principatus@NN dispensatorius@ADJ principor@V coaeternitas@NN iudiciarius@ADJ
+sg_pos,5,potestas,20,10,0,,dominatio@NN potentia@NN pontificium@NN principor@V terrigenus@ADJ iudiciarius@ADJ dignitas@NN supernas@NN dominatus@NN principatus@NN
+sg_pos,5,potestas,21,10,0,,dominatio@NN pontificium@NN potentia@NN principor@V dignitas@NN terrigenus@ADJ principatus@NN coaeternitas@NN iurisdictio@NN dominatus@NN
+sg_pos,5,potestas,22,10,0,,dominatio@NN principatus@NN principor@V potentia@NN dignitas@NN pontificium@NN dominatus@NN tribunicius@ADJ iudiciarius@ADJ iurisdictio@NN
+sg_pos,5,potestas,23,10,0,,dominatio@NN pontificium@NN potentia@NN actu@ADV principor@V coaeternitas@NN principatus@NN dominatus@NN dignitas@NN iudiciarius@ADJ
+sg_pos,5,potestas,24,10,0,,dominatio@NN potentia@NN pontificium@NN principor@V dominatus@NN actu@ADV iurisdictio@NN iudiciarius@ADJ dispensatorius@ADJ licentia@NN
+sg_pos,5,potestas,25,10,0,,dominatio@NN potentia@NN pontificium@NN dignitas@NN dominatus@NN principor@V iudiciarius@ADJ principatus@NN animalis@NN imperturbabilis@ADJ
+sg_pos,50,ciuitas,1,10,3,urbs oppidum regio,urbs@NN prouincia@NN metropolis@NN hierosolyma@NE dioecesis@NN regio@NN oppidum@NN ecclesia@NN habitator@NN territorium@NN
+sg_pos,50,ciuitas,2,10,3,urbs oppidum regio,urbs@NN prouincia@NN hierosolyma@NE regio@NN metropolis@NN dioecesis@NN ecclesia@NN oppidum@NN alexandria@NE toronicus@ADJ
+sg_pos,50,ciuitas,3,10,4,urbs oppidum regio castellum,urbs@NN prouincia@NN metropolis@NN hierosolyma@NE oppidum@NN dioecesis@NN regio@NN syria@NE castellum@NN ecclesia@NN
+sg_pos,50,ciuitas,4,10,4,urbs oppidum regio castellum,urbs@NN prouincia@NN hierosolyma@NE oppidum@NN castellum@NN dioecesis@NN metropolis@NN ecclesia@NN regio@NN syria@NE
+sg_pos,50,ciuitas,5,10,3,urbs regio castellum,urbs@NN prouincia@NN metropolis@NN ecclesia@NN dioecesis@NN hierosolyma@NE castellum@NN regio@NN syracusanus@ADJ territorium@NN
+sg_pos,50,ciuitas,6,10,4,urbs insula regio castellum,urbs@NN prouincia@NN metropolis@NN hierosolyma@NE regio@NN dioecesis@NN castellum@NN ecclesia@NN insula@NN syria@NE
+sg_pos,50,ciuitas,7,10,4,urbs oppidum regio castellum,urbs@NN prouincia@NN hierosolyma@NE regio@NN metropolis@NN ecclesia@NN dioecesis@NN oppidum@NN ciuis@NN castellum@NN
+sg_pos,50,ciuitas,8,10,3,urbs oppidum regio,urbs@NN prouincia@NN regio@NN metropolis@NN hierosolyma@NE dioecesis@NN toronicus@ADJ oppidum@NN syracusanus@ADJ ecclesia@NN
+sg_pos,50,ciuitas,9,10,4,urbs castrum regio castellum,urbs@NN prouincia@NN metropolis@NN regio@NN dioecesis@NN hierosolyma@NE ecclesia@NN alexandria@NE castellum@NN castrum@NN
+sg_pos,50,ciuitas,10,10,3,urbs regio castellum,urbs@NN prouincia@NN hierosolyma@NE regio@NN ecclesia@NN dioecesis@NN metropolis@NN castellum@NN habitator@NN toronicus@ADJ
+sg_pos,50,ciuitas,11,10,5,urbs oppidum castrum regio castellum,urbs@NN prouincia@NN hierosolyma@NE dioecesis@NN metropolis@NN oppidum@NN castellum@NN regio@NN castrum@NN samaria@NE
+sg_pos,50,ciuitas,12,10,3,urbs oppidum regio,urbs@NN prouincia@NN hierosolyma@NE dioecesis@NN regio@NN metropolis@NN ecclesia@NN oppidum@NN syria@NE alexandria@NE
+sg_pos,50,ciuitas,13,10,4,urbs oppidum regio castellum,urbs@NN hierosolyma@NE metropolis@NN prouincia@NN castellum@NN ecclesia@NN oppidum@NN regio@NN dioecesis@NN habitator@NN
+sg_pos,50,ciuitas,14,10,4,urbs oppidum regio castellum,urbs@NN prouincia@NN metropolis@NN dioecesis@NN castellum@NN regio@NN habitator@NN ecclesia@NN hierosolyma@NE oppidum@NN
+sg_pos,50,ciuitas,15,10,3,urbs regio castellum,urbs@NN prouincia@NN hierosolyma@NE metropolis@NN regio@NN dioecesis@NN ecclesia@NN castellum@NN territorium@NN arelatensis@ADJ
+sg_pos,50,ciuitas,16,10,4,urbs oppidum castrum regio,urbs@NN prouincia@NN metropolis@NN regio@NN toronicus@ADJ ecclesia@NN dioecesis@NN hierosolyma@NE castrum@NN oppidum@NN
+sg_pos,50,ciuitas,17,10,3,urbs regio castellum,urbs@NN prouincia@NN hierosolyma@NE regio@NN metropolis@NN dioecesis@NN castellum@NN alexandria@NE syria@NE domus@NN
+sg_pos,50,ciuitas,18,10,4,urbs uilla oppidum regio,urbs@NN prouincia@NN metropolis@NN hierosolyma@NE ecclesia@NN regio@NN syria@NE oppidum@NN dioecesis@NN uilla@NN
+sg_pos,50,ciuitas,19,10,4,urbs oppidum regio castellum,urbs@NN prouincia@NN hierosolyma@NE metropolis@NN dioecesis@NN ecclesia@NN regio@NN oppidum@NN alexandria@NE castellum@NN
+sg_pos,50,ciuitas,20,10,4,urbs oppidum regio castellum,urbs@NN prouincia@NN hierosolyma@NE metropolis@NN regio@NN ecclesia@NN castellum@NN oppidum@NN tyros@NE dioecesis@NN
+sg_pos,50,ciuitas,21,10,2,urbs regio,urbs@NN prouincia@NN metropolis@NN hierosolyma@NE tyros@NE regio@NN ecclesia@NN domus@NN syracusanus@ADJ arelatensis@ADJ
+sg_pos,50,ciuitas,22,10,2,urbs regio,urbs@NN prouincia@NN regio@NN metropolis@NN dioecesis@NN hierosolyma@NE syria@NE ecclesia@NN ciuis@NN syracusanus@ADJ
+sg_pos,50,ciuitas,23,10,2,urbs regio,urbs@NN prouincia@NN metropolis@NN hierosolyma@NE ecclesia@NN dioecesis@NN habitator@NN syria@NE regio@NN carthago@NE
+sg_pos,50,ciuitas,24,10,4,urbs oppidum regio castellum,urbs@NN prouincia@NN metropolis@NN hierosolyma@NE regio@NN dioecesis@NN ecclesia@NN oppidum@NN castellum@NN syracusanus@ADJ
+sg_pos,50,ciuitas,25,10,4,urbs oppidum regio castellum,urbs@NN prouincia@NN hierosolyma@NE oppidum@NN regio@NN metropolis@NN ecclesia@NN castellum@NN habitator@NN dioecesis@NN
+sg_pos,50,pontifex,1,9,1,sacerdos,sacerdos@NN antistes@NN praesul@NN episcopus@NN presbyter@NN archiepiscopus@NN beatissimus@NN archediaconus@NN papa@NN
+sg_pos,50,pontifex,2,9,2,sacerdos princeps,sacerdos@NN antistes@NN praesul@NN episcopus@NN presbyter@NN sergius@NP princeps@NN wilfridus@NP praedecessor@NN
+sg_pos,50,pontifex,3,9,1,sacerdos,sacerdos@NN antistes@NN episcopus@NN praesul@NN presbyter@NN wilfridus@NP archediaconus@NN papa@NN archiepiscopus@NN
+sg_pos,50,pontifex,4,9,2,sacerdos princeps,sacerdos@NN praesul@NN antistes@NN episcopus@NN presbyter@NN archediaconus@NN princeps@NN papa@NN archiepiscopus@NN
+sg_pos,50,pontifex,5,9,2,sacerdos princeps,sacerdos@NN antistes@NN praesul@NN presbyter@NN episcopus@NN archediaconus@NN princeps@NN diaconus@NN archiepiscopus@NN
+sg_pos,50,pontifex,6,9,2,sacerdos princeps,sacerdos@NN praesul@NN antistes@NN presbyter@NN princeps@NN episcopus@NN archediaconus@NN archiepiscopus@NN wilfridus@NP
+sg_pos,50,pontifex,7,9,2,sacerdos princeps,sacerdos@NN antistes@NN praesul@NN episcopus@NN princeps@NN presbyter@NN papa@NN sergius@NP praedecessor@NN
+sg_pos,50,pontifex,8,9,1,sacerdos,sacerdos@NN antistes@NN presbyter@NN praesul@NN episcopus@NN wilfridus@NP turonicus@ADJ diaconus@NN archiepiscopus@NN
+sg_pos,50,pontifex,9,9,1,sacerdos,sacerdos@NN praesul@NN antistes@NN presbyter@NN episcopus@NN papa@NN sergius@NP archiepiscopus@NN archediaconus@NN
+sg_pos,50,pontifex,10,9,1,sacerdos,sacerdos@NN antistes@NN praesul@NN episcopus@NN presbyter@NN archediaconus@NN archiepiscopus@NN papa@NN abbatissa@NN
+sg_pos,50,pontifex,11,9,1,sacerdos,sacerdos@NN praesul@NN antistes@NN episcopus@NN presbyter@NN papa@NN diaconus@NN diacon@NN archediaconus@NN
+sg_pos,50,pontifex,12,9,2,sacerdos princeps,sacerdos@NN antistes@NN praesul@NN episcopus@NN presbyter@NN princeps@NN archiepiscopus@NN wilfridus@NP episcopalis@ADJ
+sg_pos,50,pontifex,13,9,1,sacerdos,sacerdos@NN praesul@NN antistes@NN episcopus@NN diaconus@NN presbyter@NN wilfridus@NP archiepiscopus@NN papa@NN
+sg_pos,50,pontifex,14,9,1,sacerdos,sacerdos@NN antistes@NN praesul@NN presbyter@NN diaconus@NN episcopus@NN wilfridus@NP papa@NN sergius@NP
+sg_pos,50,pontifex,15,9,2,sacerdos princeps,sacerdos@NN antistes@NN praesul@NN presbyter@NN episcopus@NN princeps@NN wilfridus@NP archiepiscopus@NN papa@NN
+sg_pos,50,pontifex,16,9,1,sacerdos,sacerdos@NN antistes@NN praesul@NN episcopus@NN sergius@NP presbyter@NN archediaconus@NN archiepiscopus@NN papa@NN
+sg_pos,50,pontifex,17,9,2,sacerdos princeps,sacerdos@NN antistes@NN praesul@NN episcopus@NN presbyter@NN princeps@NN wilfridus@NP papa@NN archiepiscopus@NN
+sg_pos,50,pontifex,18,9,2,sacerdos princeps,sacerdos@NN antistes@NN praesul@NN episcopus@NN presbyter@NN papa@NN diaconus@NN archediaconus@NN princeps@NN
+sg_pos,50,pontifex,19,9,2,sacerdos princeps,sacerdos@NN antistes@NN praesul@NN episcopus@NN presbyter@NN princeps@NN praedecessor@NN papa@NN archediaconus@NN
+sg_pos,50,pontifex,20,9,1,sacerdos,sacerdos@NN praesul@NN antistes@NN presbyter@NN episcopus@NN praedecessor@NN papa@NN archediaconus@NN wilfridus@NP
+sg_pos,50,pontifex,21,9,1,sacerdos,sacerdos@NN praesul@NN antistes@NN episcopus@NN presbyter@NN archediaconus@NN praedecessor@NN turonicus@ADJ festiuitas@NN
+sg_pos,50,pontifex,22,9,2,sacerdos princeps,sacerdos@NN antistes@NN praesul@NN episcopus@NN presbyter@NN princeps@NN praedecessor@NN episcopalis@ADJ sergius@NP
+sg_pos,50,pontifex,23,9,1,sacerdos,sacerdos@NN antistes@NN praesul@NN episcopus@NN papa@NN presbyter@NN wilfridus@NP archiepiscopus@NN ezra@NE
+sg_pos,50,pontifex,24,9,1,sacerdos,sacerdos@NN praesul@NN presbyter@NN antistes@NN episcopus@NN archediaconus@NN archiepiscopus@NN papa@NN sergius@NP
+sg_pos,50,pontifex,25,9,1,sacerdos,sacerdos@NN antistes@NN episcopus@NN praesul@NN presbyter@NN archiepiscopus@NN wilfridus@NP diaconus@NN rex@NN
+sg_pos,50,potestas,1,10,0,,dominatio@NN potentia@NN satanas@NE dignitas@NN principatus@NN solus@NN uoluntas@NN arbitrium@NN libertas@NN maiestas@NN
+sg_pos,50,potestas,2,10,0,,dominatio@NN potentia@NN principatus@NN dignitas@NN libertas@NN principaliter@ADV tyrannicus@ADJ arbitrium@NN uoluntas@NN licentia@NN
+sg_pos,50,potestas,3,10,0,,dominatio@NN potentia@NN principatus@NN dignitas@NN confidentia@NN libertas@NN potens@ADJ satanas@NE tyrannicus@ADJ uoluntas@NN
+sg_pos,50,potestas,4,10,0,,dominatio@NN potentia@NN dignitas@NN libertas@NN arbitrium@NN omnipotentia@NN uoluntas@NN principatus@NN satanas@NE potens@ADJ
+sg_pos,50,potestas,5,10,0,,dominatio@NN potentia@NN dignitas@NN principatus@NN libertas@NN omnipotentia@NN uoluntas@NN dominor@V tyrannicus@ADJ praedestino@V
+sg_pos,50,potestas,6,10,0,,dominatio@NN potentia@NN dignitas@NN arbitrium@NN libertas@NN uoluntas@NN licentia@NN principatus@NN principaliter@ADV dominor@V
+sg_pos,50,potestas,7,10,0,,dominatio@NN potentia@NN dignitas@NN principatus@NN maiestas@NN arbitrium@NN uoluntas@NN satanas@NE potens@ADJ confidentia@NN
+sg_pos,50,potestas,8,10,0,,potentia@NN dominatio@NN dignitas@NN principatus@NN potens@ADJ tyrannicus@ADJ licentia@NN libertas@NN maiestas@NN confidentia@NN
+sg_pos,50,potestas,9,10,0,,dominatio@NN potentia@NN dignitas@NN uoluntas@NN principatus@NN satanas@NE tyrannicus@ADJ libertas@NN praedestino@V omnipotentia@NN
+sg_pos,50,potestas,10,10,0,,dominatio@NN dignitas@NN potentia@NN principatus@NN potens@ADJ praescientia@NN licentia@NN omnipotentia@NN libertas@NN praedestino@V
+sg_pos,50,potestas,11,10,0,,dominatio@NN potentia@NN dignitas@NN principatus@NN licentia@NN uoluntas@NN satanas@NE arbitrium@NN libertas@NN maiestas@NN
+sg_pos,50,potestas,12,10,0,,potentia@NN dominatio@NN dignitas@NN principatus@NN uoluntas@NN potens@ADJ omnipotentia@NN arbitrium@NN solus@NN libertas@NN
+sg_pos,50,potestas,13,10,0,,dominatio@NN potentia@NN principatus@NN dignitas@NN potens@ADJ uoluntas@NN praescientia@NN dominor@V tyrannicus@ADJ licentia@NN
+sg_pos,50,potestas,14,10,0,,dominatio@NN potentia@NN dignitas@NN potens@ADJ principatus@NN satanas@NE uoluntas@NN dicio@NN maiestas@NN arbitrium@NN
+sg_pos,50,potestas,15,10,0,,dominatio@NN potentia@NN dignitas@NN principatus@NN solus@NN potens@ADJ dominor@V omnipotentia@NN maiestas@NN arbitrium@NN
+sg_pos,50,potestas,16,10,0,,potentia@NN dominatio@NN dignitas@NN principatus@NN libertas@NN arbitrium@NN potens@ADJ omnipotentia@NN uoluntas@NN dominor@V
+sg_pos,50,potestas,17,10,0,,dominatio@NN potentia@NN dignitas@NN principatus@NN praedestino@V dominor@V arbitrium@NN uoluntas@NN praescientia@NN satanas@NE
+sg_pos,50,potestas,18,10,0,,dominatio@NN potentia@NN dignitas@NN principatus@NN potens@ADJ licentia@NN dominor@V praescientia@NN confidentia@NN solus@NN
+sg_pos,50,potestas,19,10,0,,dominatio@NN dignitas@NN potentia@NN principatus@NN libertas@NN satanas@NE tyrannicus@ADJ praescientia@NN arbitrium@NN uoluntas@NN
+sg_pos,50,potestas,20,10,0,,dominatio@NN potentia@NN dignitas@NN principatus@NN dominor@V licentia@NN satanas@NE maiestas@NN arbitrium@NN potens@ADJ
+sg_pos,50,potestas,21,10,0,,dominatio@NN potentia@NN dignitas@NN principatus@NN libertas@NN praescientia@NN potens@ADJ uoluntas@NN satanas@NE principaliter@ADV
+sg_pos,50,potestas,22,10,0,,dominatio@NN principatus@NN potentia@NN dignitas@NN licentia@NN arbitrium@NN dominor@V potens@ADJ libertas@NN maiestas@NN
+sg_pos,50,potestas,23,10,0,,dominatio@NN potentia@NN principatus@NN dignitas@NN maiestas@NN uoluntas@NN potens@ADJ libertas@NN dominor@V praescientia@NN
+sg_pos,50,potestas,24,10,0,,dominatio@NN potentia@NN licentia@NN dignitas@NN omnipotentia@NN uoluntas@NN arbitrium@NN satanas@NE principatus@NN libertas@NN
+sg_pos,50,potestas,25,10,0,,dominatio@NN potentia@NN dignitas@NN principatus@NN satanas@NE potens@ADJ dominor@V uoluntas@NN praedestino@V praescientia@NN

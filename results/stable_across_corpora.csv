@@ -1,0 +1,143 @@
+﻿series,lemma,n,in_all_50
+cbow_pos__beda,populus,6,gens@NN iudaeus@NE multitudo@NN plebs@NN synagoga@NN turba@NN
+cbow_pos__beda,gens,5,iudaea@NE iudaeus@NE natio@NN plebs@NN populus@NN
+cbow_pos__beda,natio,3,gens@NN prouincia@NN regio@NN
+cbow_pos__beda,plebs,5,gens@NN grex@NN natio@NN populus@NN turba@NN
+cbow_pos__beda,uulgus,0,
+cbow_pos__beda,multitudo,5,innumerabilis@ADJ natio@NN numerositas@NN plebs@NN turba@NN
+cbow_pos__beda,tribus,5,betlehem@NE iudas@NE leui@NP manasses@NE stirps@NN
+cbow_pos__beda,stirps,3,progenies@NN prosapia@NN tribus@NN
+cbow_pos__beda,genus,6,accidentia@NN differens@ADJ differentia@NN species@NN specificus@ADJ specio@V
+cbow_pos__beda,familia,1,stirps@NN
+cbow_pos__beda,communitas,1,partitio@NN
+cbow_pos__beda,societas,3,concordia@NN consortium@NN unio@V
+cbow_pos__beda,ciuitas,7,dioecesis@NN insula@NN oppidum@NN prouincia@NN regio@NN uilla@NN urbs@NN
+cbow_pos__beda,urbs,5,ciuitas@NN insula@NN oppidum@NN sicilia@NE territorium@NN
+cbow_pos__beda,ciuis,1,gotha@NE
+cbow_pos__beda,oppidum,4,castellum@NN insula@NN sicilia@NE thracia@NE
+cbow_pos__beda,castrum,5,castellum@NN murus@NN oppidum@NN pagus@NN rhenus@NE
+cbow_pos__beda,patria,5,felicito@V patrius@ADJ peregrinatio@NN regnum@NN temporalia@NN
+cbow_pos__beda,prouincia,6,africa@NE britannia@NE gallia@NE italia@NE regio@NN sicilia@NE
+cbow_pos__beda,regio,6,britannia@NE insula@NN italia@NE oppidum@NN prouincia@NN sicilia@NE
+cbow_pos__beda,territorium,5,castellum@NN pagus@NN suburbanum@NN uilla@NN xenodochium@NN
+cbow_pos__beda,municipium,0,
+cbow_pos__beda,pagus,6,castellum@NN insula@NN oppidum@NN sicilia@NE territorium@NN uilla@NN
+cbow_pos__beda,rex,3,chilpericus@NP dagobertus@NP rego@V
+cbow_pos__beda,princeps,5,imperator@NN princeps@ADJ principatus@NN rex@NN senatus@NN
+cbow_pos__beda,dux,4,comes@NN exercitus@NN sigybertus@NP theudebertus@NP
+cbow_pos__beda,imperator,6,augustus@NP constantio@NP patricius@NN theodosius@NP ualens@NP ualentinianus@NP
+cbow_pos__beda,comes,1,patricius@NN
+cbow_pos__beda,magistratus,0,
+cbow_pos__beda,regnum,4,dominatio@NN imperium@NN patria@NN regno@V
+cbow_pos__beda,imperium,6,dicio@NN dominatio@NN monarchia@NN principatus@NN regnum@NN sceptrum@NN
+cbow_pos__beda,principatus,5,dicio@NN dominatio@NN imperium@NN monarchia@NN sceptrum@NN
+cbow_pos__beda,potestas,7,arbitrium@NN dignitas@NN dominatio@NN dominor@V licentia@NN potentia@NN principatus@NN
+cbow_pos__beda,auctoritas,9,canon@NN decretum@NN edictum@NN iussio@NN praeceptio@NN sanctio@NN sententia@NN statutum@NN traditio@NN
+cbow_pos__beda,dominium,7,dicio@NN dominatio@NN dominatus@NN fiscus@NN ius@NN libertas@NN tuitio@NN
+cbow_pos__beda,lex,3,mandatum@NN praeceptum@NN traditio@NN
+cbow_pos__beda,ius,6,dicio@NN dominium@NN fiscus@NN possessio@NN praedium@NN priuilegium@NN
+cbow_pos__beda,iustitia,5,aequitas@NN equito@V iniustitia@NN innocentia@NN misericordia@NN
+cbow_pos__beda,iudex,8,animaduersio@NN arbiter@NN districtio@NN districtus@ADJ districtus@NN examen@NN iudicium@NN iudico@V
+cbow_pos__beda,iudicium,8,animaduersio@NN districtio@NN examen@NN examinatio@NN iudex@NN iudico@V uindicta@NN ultio@NN
+cbow_pos__beda,iudico,3,condemno@V culpo@V damno@V
+cbow_pos__beda,causa,6,inquisitio@NN negotium@NN querela@NN res@NN reus@ADJ utilitas@NN
+cbow_pos__beda,sententia,6,assertio@NN auctoritas@NN decretum@NN examinatio@NN inquisitio@NN sententio@V
+cbow_pos__beda,decretum,7,auctoritas@NN canon@NN constitutio@NN decerno@V edictum@NN sanctio@NN statutum@NN
+cbow_pos__beda,constitutio,5,canon@NN decretum@NN sanctio@NN statutum@NN tenor@NN
+cbow_pos__beda,iussio,9,auctoritas@NN decretum@NN edictum@NN iussum@NN ordinatio@NN permissio@NN petitio@NN praeceptio@NN sanctio@NN
+cbow_pos__beda,consuetudo,4,canon@NN mos@NN sanctio@NN usus@NN
+cbow_pos__beda,ecclesia,6,basilica@NN ciuitas@NN concilium@NN congregatio@NN ecclesiasticus@ADJ synodus@NN
+cbow_pos__beda,pontifex,5,antistes@NN archiepiscopus@NN episcopus@NN papa@NN praesul@NN
+cbow_pos__beda,episcopus,7,antiochenus@NE archediaconus@NN archiepiscopus@NN diacon@NN diaconus@NN georgius@NP presbyter@NN
+cbow_pos__beda,sacerdos,3,clerus@NN minister@NN pontifex@NN
+cbow_pos__beda,clerus,4,clericus@NN conuentus@NN diacon@NN parochia@NN
+cbow_pos__beda,presbyter,8,abbas@NN archediaconus@NN archipresbyter@NN diacon@NN diaconus@NN episcopus@NN notarius@NN subdiaconus@NN
+cbow_pos__beda,diaconus,7,archediaconus@NN archipresbyter@NN diacon@NN honoratus@NP notarius@NN presbyter@NN subdiaconus@NN
+cbow_pos__beda,antistes,6,confessor@NN martinus@NP papa@NN pontifex@NN praesul@NN seuerinus@NP
+cbow_pos__beda,concilium,5,acacius@NP chalcedonensis@ADJ decretum@NN dioscorus@NP synodus@NN
+cbow_pos__beda,synodus,6,acacius@NP chalcedonensis@ADJ concilium@NN cyrillus@NP dioscorus@NP theodorus@NP
+cbow_pos__beda,ministerium,2,cultus@NN officium@NN
+cbow_pos__beda,officium,3,administratio@NN ministerium@NN obsequium@NN
+cbow_pos__beda,pax,5,amicitia@NN concordia@NN foedus@NN pango@V tranquillitas@NN
+cbow_pos__beda,bellum,6,bellus@ADJ certamen@NN congressio@NN parthus@NE proelium@NN pugna@NN
+cbow_pos__beda,fides,7,credulitas@NN doctrina@NN dogma@NN fide@ADV fido@V fidus@ADJ religio@NN
+cbow_pos__beda,libertas,3,dominatio@NN dominium@NN seruitus@NN
+cbow_pos__beda,seruitus,8,captiuitas@NN dominatio@NN dominatus@NN dominium@NN iugum@NN libertas@NN seruitium@NN uinculum@NN
+cbow_pos__beda,seruus,2,ancilla@NN famulus@NN
+cbow_pos__beda,liber,5,alienus@NN arbitrium@NN liberi@NN libertas@NN seruilis@ADJ
+cbow_pos__beda,dominus,4,conditor@NN deo@NP deus@NN redemptor@NN
+cbow_pos__beda,dominatio,4,dicio@NN dominium@NN imperium@NN principatus@NN
+cbow_pos__beda,rego,3,dagobertus@NP rex@NN theudericus@NP
+cbow_pos__beda,impero,3,annuo@V iubeo@V obtempero@V
+cbow_pos__beda,oboedio,3,obsecundo@V obtempero@V seruio@V
+cbow_pos__control,populus,9,gens@NN israel@NE iudaea@NE iudaeus@NE multitudo@NN natio@NN plebs@NN synagoga@NN turba@NN
+cbow_pos__control,gens,7,anglus@NE iudaea@NE iudaeus@NE natio@NN plebs@NN populus@NN synagoga@NN
+cbow_pos__control,natio,8,anglus@NE britannia@NE gens@NN iudaea@NE picti@NE prouincia@NN saxones@NE scoti@NE
+cbow_pos__control,plebs,4,gens@NN grex@NN natio@NN populus@NN
+cbow_pos__control,uulgus,1,ferox@ADJ
+cbow_pos__control,multitudo,2,innumerabilis@ADJ turba@NN
+cbow_pos__control,tribus,9,beniamin@NP betlehem@NE ephraim@NP iaphet@NP iudas@NE leui@NP manasses@NE sem@NP stirps@NN
+cbow_pos__control,stirps,4,progenies@NN prosapia@NN sem@NP tribus@NN
+cbow_pos__control,genus,6,accidentia@NN differens@ADJ differentia@NN species@NN specificus@ADJ specio@V
+cbow_pos__control,familia,3,nepos@NN possessio@NN stirps@NN
+cbow_pos__control,communitas,0,
+cbow_pos__control,societas,6,collegium@NN concordia@NN consortium@NN copula@NN unio@V unitas@NN
+cbow_pos__control,ciuitas,8,dioecesis@NN hierosolyma@NE insula@NN oppidum@NN prouincia@NN regio@NN uilla@NN urbs@NN
+cbow_pos__control,urbs,6,ciuitas@NN insula@NN oppidum@NN rauenna@NE sicilia@NE territorium@NN
+cbow_pos__control,ciuis,2,barbarus@NN gotha@NE
+cbow_pos__control,oppidum,4,castellum@NN insula@NN neapolis@NE thracia@NE
+cbow_pos__control,castrum,4,castellum@NN murus@NN oppidum@NN pagus@NN
+cbow_pos__control,patria,3,patrius@ADJ peregrinatio@NN regnum@NN
+cbow_pos__control,prouincia,9,africa@NE britannia@NE gallia@NE insula@NN italia@NE metropolis@NN orientalis@NE regio@NN sicilia@NE
+cbow_pos__control,regio,5,britannia@NE insula@NN oppidum@NN prouincia@NN sicilia@NE
+cbow_pos__control,territorium,7,castellum@NN oppidum@NN pagus@NN sicilia@NE suburbanum@NN uilla@NN xenodochium@NN
+cbow_pos__control,municipium,2,neapolis@NE oppidum@NN
+cbow_pos__control,pagus,6,castellum@NN insula@NN oppidum@NN sicilia@NE territorium@NN uilla@NN
+cbow_pos__control,rex,4,chilpericus@NP dagobertus@NP regina@NN rego@V
+cbow_pos__control,princeps,5,imperator@NN princeps@ADJ principatus@NN rex@NN senatus@NN
+cbow_pos__control,dux,4,ductor@NN exercitus@NN theudebertus@NP theudericus@NP
+cbow_pos__control,imperator,7,augustus@NP constantio@NP constantius@NP patricius@NN theodosius@NP ualens@NP ualentinianus@NP
+cbow_pos__control,comes,2,patricius@NN theudebertus@NP
+cbow_pos__control,magistratus,0,
+cbow_pos__control,regnum,6,hereditas@NN imperium@NN patria@NN principatus@NN regno@V rex@NN
+cbow_pos__control,imperium,7,augustus@NP dicio@NN dominatio@NN monarchia@NN principatus@NN regnum@NN sceptrum@NN
+cbow_pos__control,principatus,6,dicio@NN dominatio@NN gubernaculum@NN imperium@NN monarchia@NN sceptrum@NN
+cbow_pos__control,potestas,6,arbitrium@NN dignitas@NN dominatio@NN libertas@NN licentia@NN potentia@NN
+cbow_pos__control,auctoritas,8,canon@NN decretum@NN edictum@NN iussio@NN praeceptio@NN sanctio@NN statutum@NN traditio@NN
+cbow_pos__control,dominium,5,dicio@NN dominatio@NN dominatus@NN fiscus@NN ius@NN
+cbow_pos__control,lex,7,decalogus@NN legalis@ADJ mandatum@NN moses@NP obseruantia@NN obseruatio@NN praeceptum@NN
+cbow_pos__control,ius,6,dicio@NN dominium@NN fiscus@NN possessio@NN praedium@NN priuilegium@NN
+cbow_pos__control,iustitia,5,aequitas@NN bonitas@NN iniustitia@NN innocentia@NN rectitudo@NN
+cbow_pos__control,iudex,6,districtio@NN districtus@NN distringo@V examen@NN iudicium@NN iudico@V
+cbow_pos__control,iudicium,6,districtio@NN examen@NN examinatio@NN iudex@NN iudico@V ultio@NN
+cbow_pos__control,iudico,5,accuso@V condemno@V culpo@V damno@V iudex@NN
+cbow_pos__control,causa,6,excusatio@NN inquisitio@NN negotium@NN querela@NN res@NN utilitas@NN
+cbow_pos__control,sententia,6,assertio@NN auctoritas@NN decretum@NN examinatio@NN responsio@NN sententio@V
+cbow_pos__control,decretum,6,auctoritas@NN canon@NN decerno@V sanctio@NN statutum@NN traditio@NN
+cbow_pos__control,constitutio,6,canon@NN decretum@NN prodecessor@NN sanctio@NN statutum@NN tenor@NN
+cbow_pos__control,iussio,6,auctoritas@NN edictum@NN iussum@NN ordinatio@NN petitio@NN praeceptio@NN
+cbow_pos__control,consuetudo,5,canon@NN mos@NN sanctio@NN traditio@NN usus@NN
+cbow_pos__control,ecclesia,7,basilica@NN ciuitas@NN concilium@NN congregatio@NN ecclesiasticus@ADJ fidelis@NN synodus@NN
+cbow_pos__control,pontifex,6,antistes@NN archiepiscopus@NN episcopus@NN papa@NN praesul@NN sacerdos@NN
+cbow_pos__control,episcopus,7,antistes@NN archediaconus@NN archiepiscopus@NN diacon@NN diaconus@NN georgius@NP presbyter@NN
+cbow_pos__control,sacerdos,5,clerus@NN leuita@NE minister@NN pontifex@NN sacerdotium@NN
+cbow_pos__control,clerus,4,clericus@NN conuentus@NN diacon@NN parochia@NN
+cbow_pos__control,presbyter,10,abbas@NN archediaconus@NN archiepiscopus@NN archipresbyter@NN diacon@NN diaconus@NN episcopus@NN honoratus@NP notarius@NN subdiaconus@NN
+cbow_pos__control,diaconus,7,archediaconus@NN archipresbyter@NN diacon@NN honoratus@NP notarius@NN presbyter@NN subdiaconus@NN
+cbow_pos__control,antistes,7,archiepiscopus@NN confessor@NN episcopus@NN papa@NN pontifex@NN praesul@NN seuerinus@NP
+cbow_pos__control,concilium,6,acacius@NP chalcedonensis@ADJ decretum@NN dioscorus@NP ephesinus@ADJ synodus@NN
+cbow_pos__control,synodus,7,acacius@NP chalcedonensis@ADJ concilium@NN cyrillus@NP diodorus@NP dioscorus@NP theodorus@NP
+cbow_pos__control,ministerium,2,minister@NN officium@NN
+cbow_pos__control,officium,3,administratio@NN ministerium@NN obsequium@NN
+cbow_pos__control,pax,6,amicitia@NN concordia@NN foedus@NN pango@V quies@NN tranquillitas@NN
+cbow_pos__control,bellum,6,bellus@ADJ certamen@NN congressio@NN parthus@NE proelium@NN pugna@NN
+cbow_pos__control,fides,7,doctrina@NN dogma@NN fide@ADV fido@V fidus@ADJ religio@NN ueritas@NN
+cbow_pos__control,libertas,6,arbitrium@NN dominatio@NN dominium@NN ius@NN liberto@V seruitium@NN
+cbow_pos__control,seruitus,6,dominatio@NN dominatus@NN dominium@NN iugum@NN libertas@NN seruitium@NN
+cbow_pos__control,seruus,3,ancilla@NN famula@NN famulus@NN
+cbow_pos__control,liber,4,alienus@ADJ arbitrium@NN liberi@NN libertas@NN
+cbow_pos__control,dominus,4,christus@NP deo@NP deus@NN redemptor@NN
+cbow_pos__control,dominatio,3,dicio@NN dominium@NN principatus@NN
+cbow_pos__control,rego,2,dagobertus@NP rex@NN
+cbow_pos__control,impero,4,annuo@V iubeo@V oboedio@V obtempero@V
+cbow_pos__control,oboedio,3,faueo@V obtempero@V seruio@V

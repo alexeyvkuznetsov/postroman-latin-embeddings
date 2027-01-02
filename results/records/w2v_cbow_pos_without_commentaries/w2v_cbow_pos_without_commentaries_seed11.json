@@ -1,0 +1,48 @@
+{
+  "series": "cbow_pos__control",
+  "seed": 11,
+  "form": "pos",
+  "part": "control",
+  "hashfxn": "zlib.crc32",
+  "parameters": {
+    "vector_size": 100,
+    "window": 5,
+    "epochs": 10,
+    "negative": 5,
+    "sample": 0.001,
+    "workers": 1,
+    "shrink_windows": true,
+    "hs": 0,
+    "cbow_mean": 1,
+    "alpha": 0.025,
+    "min_alpha": 0.0001,
+    "sorted_vocab": 1,
+    "ns_exponent": 0.75,
+    "min_count": 5,
+    "sg": 0,
+    "seed": 11
+  },
+  "source_sha256": "be83c89e286fe5bc25103c101aed74fcc80977d2fba7840d8ed5a869eb98c010",
+  "metadata_sha256": "f7f7c2b5a45bd450424482c11b0c224fbf7c074152db8f935669c9670f9a5d22",
+  "excluded": [
+    "64873_070_7163",
+    "65107_075_7397",
+    "65108_076_7398"
+  ],
+  "filename": "w2v_cbow_pos_without_commentaries_seed11.model",
+  "origin": "local",
+  "environment": {
+    "python": "3.12.10",
+    "gensim": "4.4.0",
+    "numpy": "2.6.0",
+    "scipy": "1.18.1",
+    "pandas": "3.1.2",
+    "system": "Windows-2022Server-10.0.20348-SP0",
+    "pythonhashseed": "unset"
+  },
+  "seconds": 77.17,
+  "effective_tokens": 28945764,
+  "vocabulary": 17526,
+  "tokens": 3562307,
+  "sha256": "2bb88e161292f5fe9b99eed9132b5bcd89070541ef1b850808ed0b95a52bdf75"
+}

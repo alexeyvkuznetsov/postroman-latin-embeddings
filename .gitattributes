@@ -4,6 +4,7 @@
 /results/** -text
 *.model binary
 *.kv binary
+#*.kv filter=lfs diff=lfs merge=lfs -text
 *.png binary
 *.zip binary
 *.ipynb text eol=lf

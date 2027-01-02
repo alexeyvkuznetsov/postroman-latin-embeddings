@@ -1,0 +1,3 @@
+﻿Серия,Словарь,Размерность,Запросов,Макс. ошибка,Файл
+cbow_pos__beda,16888,2500,71,2.5749206544745107e-07,w2v_cbow_pos_without_bede_mean25.kv
+cbow_pos__control,17526,2500,71,3.051757812011502e-07,w2v_cbow_pos_without_commentaries_mean25.kv
