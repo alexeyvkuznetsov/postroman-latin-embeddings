@@ -1,0 +1,4 @@
+﻿A,Б,Только A,Только Б,Точный p Макнемара
+cbow_plain · mean_cos,sg_plain · mean_cos,36,56,0.04701156164485404
+cbow_plain · mean_cos,cbow_plain · gpa,7,3,0.34375
+sg_plain · mean_cos,sg_plain · gpa,3,3,1.0
